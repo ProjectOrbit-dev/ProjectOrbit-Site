@@ -11,6 +11,7 @@
 
 const ORIGINS = [
   "https://bossxbaby.github.io",
+  "https://projectorbit-dev.github.io",
   "http://localhost:8765",
   "http://127.0.0.1:8765",
 ];
