@@ -44,7 +44,7 @@
   <main id="top">
     <!-- HERO -->
     <section class="hero">
-      <p class="eyebrow reveal"><span class="dot" aria-hidden="true"></span> Für Windows 10 &amp; 11 · Version 0.9.3</p>
+      <p class="eyebrow reveal"><span class="dot" aria-hidden="true"></span> Für Windows 10 &amp; 11 · Version 0.9.4</p>
       <h1 class="reveal">
         Deine obere Kante.<br>
         <em>Jetzt kann sie alles.</em>
@@ -167,7 +167,7 @@
         <article class="card reveal">
           <div class="card-icon" aria-hidden="true">🎧</div>
           <h3>Spotify</h3>
-          <p>Steuert die Spotify-App direkt, ohne Anmeldung: Titel, Cover, Play/Pause, Vor/Zurück, Spulen, Zufall. In der experimentellen Ausgabe zusätzlich Playlists, Suche und Warteschlange; die Standard-Ausgabe regelt die Lautstärke nur von Spotify.</p>
+          <p>Der Musik-Tab steuert die Spotify-App direkt, ohne Anmeldung und ohne Premium: Titel, Cover, Play/Pause, Vor/Zurück.</p>
         </article>
         <article class="card reveal">
           <div class="card-icon" aria-hidden="true">⧉</div>
@@ -280,7 +280,7 @@
       <div class="section-head reveal">
         <p class="kicker">Zwei Ausgaben</p>
         <h2>Standard oder <em>Experimentell.</em></h2>
-        <p>Jede Ausgabe hat ihr eigenes Setup. Sie unterscheiden sich im Spotify-Tab; Experimentell hat zusätzlich Funktionen im Test. Wechseln: das Setup der anderen Ausgabe starten, es ersetzt die installierte, deine Einstellungen bleiben erhalten.</p>
+        <p>Jede Ausgabe hat ihr eigenes Setup. Experimentell hat zusätzlich Funktionen im Test. Wechseln: das Setup der anderen Ausgabe starten, es ersetzt die installierte, deine Einstellungen bleiben erhalten.</p>
       </div>
 
       <div class="editions reveal">
@@ -288,9 +288,8 @@
           <p class="badge">Empfohlen</p>
           <h3>Standard</h3>
           <dl>
-            <dt>Spotify-Tab</dt><dd>Titel, Interpret, Cover, Play/Pause, Vor/Zurück, Spulen, Zufall, „Spotify öffnen“</dd>
+            <dt>Funktionen</dt><dd>alle, ohne die Funktionen im Test</dd>
             <dt>Einrichtung</dt><dd>keine</dd>
-            <dt>Spotify Premium</dt><dd>nicht nötig</dd>
             <dt>Wer kann es nutzen</dt><dd>jeder</dd>
           </dl>
         </article>
@@ -298,11 +297,10 @@
           <p class="badge warn">Auf eigene Gefahr</p>
           <h3>Experimentell</h3>
           <dl>
-            <dt>Spotify-Tab</dt><dd>zusätzlich Playlists, Suche, Warteschlange (einreihen, umsortieren, entfernen), Wiederholen</dd>
-            <dt>Einrichtung</dt><dd>eigener Spotify-Entwicklerzugang, Schritt für Schritt im Setup erklärt</dd>
-            <dt>Spotify Premium</dt><dd>nötig</dd>
+            <dt>Funktionen</dt><dd>alles aus Standard</dd>
             <dt>Im Test</dt><dd>Lüfter-Tab: Temperaturen, Drehzahlen und Lüftersteuerung mit Adminrechten und Treiberzugriff</dd>
-            <dt>Wer kann es nutzen</dt><dd>du und wenige freigeschaltete Konten (Vorgabe von Spotify)</dd>
+            <dt>Einrichtung</dt><dd>keine; den Treiber PawnIO für den Lüfter-Tab installierst du selbst</dd>
+            <dt>Wer kann es nutzen</dt><dd>jeder, auf eigene Gefahr</dd>
           </dl>
           <p class="edition-warn">⚠ Greift tief ins System ein. Nur für erfahrene Nutzer, Nutzung auf eigene Gefahr.</p>
         </article>
@@ -333,9 +331,8 @@
           <p>Deine Einstellungen, Aufnahmen und der Clipboard-Verlauf liegen lokal auf deinem PC, in <code>%LOCALAPPDATA%\Project Orbit</code> und deinen Ordnern für Musik, Bilder und Videos. Uns erreichen diese Daten nicht. Einige Funktionen verbinden sich aber mit Diensten Dritter: Spotify (experimentell), Songtexte, Wetter, Krypto- und Aktienkurse, eigene Web-Widgets, der Zeitabgleich mit der PTB, der YouTube-Download und das optionale Laden von ffmpeg. Was dabei übertragen wird, steht in der <a href="datenschutz.html#app">Datenschutzerklärung</a>.</p>
         </div>
         <ul class="checks">
-          <li>Keine Telemetrie, keine Absturzberichte, keine Werbung (geprüft im Quellcode von 0.9.3)</li>
+          <li>Keine Telemetrie, keine Absturzberichte, keine Werbung (geprüft im Quellcode von 0.9.4)</li>
           <li>Passwortmanager-Inhalte landen nicht im Clipboard-Verlauf; angepinnte Einträge werden unverschlüsselt gespeichert</li>
-          <li>Das Spotify-Token wird mit Windows-Verschlüsselung gespeichert</li>
           <li>Songtexte kommen nur, wenn du sie einschaltest (von lrclib.net)</li>
         </ul>
       </div>
@@ -467,7 +464,7 @@
         </details>
         <details>
           <summary>Brauche ich Spotify Premium?</summary>
-          <p>Für die Standard-Ausgabe nicht. Nur die experimentelle Ausgabe mit Playlists, Suche und Warteschlange braucht Premium und einen eigenen Spotify-Entwicklerzugang.</p>
+          <p>Nein. Project Orbit steuert Spotify über die Windows-Mediensteuerung, ohne Anmeldung, in beiden Ausgaben.</p>
         </details>
         <details>
           <summary>Stört die Insel in Spielen?</summary>
@@ -513,7 +510,28 @@
 
       <div class="changelog reveal">
         <details open>
-          <summary><span class="ver">0.9.3</span><span class="date">04.12.2026</span><span class="tag-new">Aktuell</span></summary>
+          <summary><span class="ver">0.9.4</span><span class="date">06.12.2026</span><span class="tag-new">Aktuell</span></summary>
+          <div class="cl-body">
+            <h4>Beide Ausgaben</h4>
+            <ul>
+              <li>Neu: <strong>Einstellungsfenster</strong> mit Seitenleiste, Suche und eigener Titelleiste (Minimieren, X oder <kbd>Esc</kbd>). Alle Auswahlen sind neu: Segment-Schalter mit gleitender Markierung, Klappmenüs mit Haken und Farbpunkten, bessere Regler, Text- und Datumsfelder.</li>
+              <li><strong>Insel:</strong> ruhigere Tab-Wechsel; Tabs bleiben an ihrem Platz und wechseln nicht mehr von selbst. Neue Tabs <strong>Dashboard</strong> (Fokus-Timer mit Live-Aktivität), <strong>Schnell</strong> (Schnellaktionen) und <strong>Apps</strong> (App-Raster, lange Namen brechen um). Der alte Aufnahme-Tab entfällt.</li>
+              <li>Neu: <strong>Designs</strong> „Pure White“, Glas, Acryl (Windows-Weichzeichner) und weitere, eigene Akzentfarbe. Der Deckkraft-Regler wirkt jetzt auch bei Glas; bei Glas und Acryl kein heller oder grauer Rand mehr um die Insel, das Musik-Leuchten ist bei Glas aus.</li>
+              <li><strong>Orbit-Taskleiste:</strong> Stile Notch, Island und Dock; Ort unten, links oder rechts (hält Platz für Fenster frei); Apps links oder mittig; eigene Deckkraft; Symbole heben sich beim Drüberfahren an; Fokus-Timer.</li>
+              <li>Neu, auf Wunsch: <strong>Startmenü</strong> über die Windows-Taste mit der Insel-Animation „Pyramide“ und <strong>Alt+Tab</strong> als Cover-Flow mit perspektivischen Fenster-Karten oder flache Live-Ansicht. Beides ist beim ersten Start aus und lässt sich einzeln einschalten.</li>
+              <li>Neue <strong>Desktop-Widgets:</strong> Wetter, Systemdaten, Countdown, Tagesuhr, Musik (Vinyl) und Schnellaktionen.</li>
+              <li><strong>Zwischenablage</strong> mit Snippets, <strong>Ablage</strong> mit Teilen über Windows, Lautstärke-Anzeige im Insel-Stil.</li>
+              <li><strong>Orbit Horizon:</strong> eigene Hintergründe aus Bild, Verlauf oder Video, mit einstellbaren Bildern pro Sekunde und Tempo.</li>
+              <li>Neu: <strong>Diktat</strong> (<kbd>Strg</kbd> + <kbd>Alt</kbd> + <kbd>D</kbd>) mit Orbit-Diktat oder Windows-Diktat; nutzt die Spracherkennung von Windows (siehe <a href="datenschutz.html#app">Datenschutz</a>).</li>
+              <li>Neu: <strong>Update-Hinweise:</strong> Die Insel meldet, wenn es eine neue Version gibt (unter ⚙ → Über abschaltbar).</li>
+              <li>Entfernt: der <strong>Spotify-Tab mit Anmeldung</strong> (Playlists, Suche, Warteschlange). Der Musik-Tab steuert Spotify weiter: Titel, Cover, Play/Pause, Vor/Zurück. Das Experimentell-Setup fragt nicht mehr nach einer Spotify-Client-ID.</li>
+            </ul>
+            <p class="cl-note">Nur Standard / nur Experimentell: keine eigenen Änderungen; Experimentell behält den Lüfter-Tab.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary><span class="ver">0.9.3</span><span class="date">04.12.2026</span></summary>
           <div class="cl-body">
             <h4>Beide Ausgaben</h4>
             <ul>
@@ -855,15 +873,15 @@
           <span class="dl-count" id="dl-count" hidden></span>
         </div>
         <p class="small rating-note" id="rating-note" hidden>Bewerten kann, wer Project Orbit über diese Seite heruntergeladen hat. Pro Internetanschluss zählt eine Stimme; eine neue Abgabe ersetzt sie. Ob jemand die App danach tatsächlich nutzt, prüfen wir nicht. <a href="datenschutz.html#bewertung">Datenschutz</a></p>
-        <p class="small">Version 0.9.3 · 8,3 MB · Windows 10 (2004+) &amp; 11 · x64 · ohne Adminrechte · <a href="#changelog">Was ist neu?</a></p>
+        <p class="small">Version 0.9.4 · 8,5 MB · Windows 10 (2004+) &amp; 11 · x64 · ohne Adminrechte · <a href="#changelog">Was ist neu?</a></p>
         <p class="small">Fehlt auf deinem PC die .NET Desktop Runtime 10, lädt das Setup sie einmalig von Microsoft nach (ca. 60 MB, fragt dann nach Adminrechten).</p>
         <p class="small">Das Setup ist nicht digital signiert. Windows SmartScreen kann deshalb warnen: „Weitere Informationen“ und dann „Trotzdem ausführen“ wählen.</p>
-        <p class="small hash">SHA-256: <code>3D9BBEBE93F51057904F21031E6DCFC2C3133F89463085B3EFF2593D832C9818</code></p>
+        <p class="small hash">SHA-256: <code>F06DAFEDF3C25BEA419A79FAC1DA520FBD9AEE0002419A8074790364C6CFDAF5</code></p>
 
         <details class="dl-details">
           <summary>Installation, Deinstallation und Sicherheit</summary>
           <dl>
-            <dt>Version</dt><dd>0.9.3 (Standard und Experimentell)</dd>
+            <dt>Version</dt><dd>0.9.4 (Standard und Experimentell)</dd>
             <dt>System</dt><dd>Windows 10 ab Version 2004 oder Windows 11, 64-Bit (x64)</dd>
             <dt>Voraussetzung</dt><dd>.NET Desktop Runtime 10. Fehlt sie, lädt das Setup sie von Microsoft herunter und installiert sie; dafür fragt Windows nach Adminrechten.</dd>
             <dt>Adminrechte</dt><dd>Project Orbit selbst installiert sich nur für deinen Benutzer, ohne Adminrechte. Nur in der experimentellen Ausgabe startet der Lüfter-Helfer mit Adminrechten, und zwar erst, wenn du im Lüfter-Tab auf „Verbinden“ klickst.</dd>
@@ -878,7 +896,7 @@
         <details class="beta-teaser">
           <summary>Lust auf was Experimentelles? <span>Teste doch unsere experimentelle Version!</span></summary>
           <div class="beta-body">
-            <p>Die experimentelle Ausgabe hat zusätzlich Playlists, Suche, Warteschlange und Wiederholen im Spotify-Tab sowie Funktionen im Test wie die Lüftersteuerung. Sie greift tief ins System ein und ist nur für erfahrene Nutzer gedacht. Falsche Lüfter-Einstellungen können zu Überhitzung oder Hardware-Schäden führen; behalte die Temperaturen im Blick.</p>
+            <p>Die experimentelle Ausgabe hat zusätzlich Funktionen im Test wie die Lüftersteuerung. Sie greift tief ins System ein und ist nur für erfahrene Nutzer gedacht. Falsche Lüfter-Einstellungen können zu Überhitzung oder Hardware-Schäden führen; behalte die Temperaturen im Blick.</p>
             <button type="button" class="beta-link" id="exp-open">⚠ Experimentell herunterladen</button>
             <p class="small">Vor dem Download musst du die Nutzungsbedingungen lesen und bestätigen.</p>
           </div>
@@ -922,8 +940,8 @@
           <button type="submit" class="btn btn-ghost" value="cancel">Abbrechen</button>
           <a class="btn exp-download is-locked" id="exp-download" aria-disabled="true" role="button" tabindex="-1">Erst beide Punkte bestätigen</a>
         </div>
-        <p class="small exp-meta">ProjectOrbit-Experimentell-Setup.exe · Version 0.9.3 · 9,9 MB · ersetzt eine installierte Standard-Ausgabe, deine Einstellungen bleiben erhalten.</p>
-        <p class="small hash exp-meta">SHA-256: <code>2C61DB9179B6989CE6A8A2825092DD93B71ABB6E96D171B61600098ED9EECC20</code></p>
+        <p class="small exp-meta">ProjectOrbit-Experimentell-Setup.exe · Version 0.9.4 · 10,1 MB · ersetzt eine installierte Standard-Ausgabe, deine Einstellungen bleiben erhalten.</p>
+        <p class="small hash exp-meta">SHA-256: <code>4ADBF898C584115FF1CDDC103F88AE5EFE4D2AB14DE15C2EAE3662302608BED3</code></p>
       </form>
     </dialog>
   </main>
@@ -938,7 +956,7 @@
         <li><a href="kontakt.html">Kontakt</a></li>
       </ul>
     </nav>
-    <p><strong>Project Orbit</strong> · Version 0.9.3 · kostenlos</p>
+    <p><strong>Project Orbit</strong> · Version 0.9.4 · kostenlos</p>
     <p class="small marks">Project Orbit ist ein unabhängiges Projekt und steht in keiner Verbindung zu Apple, Spotify, Discord, Google oder Microsoft; es wird von diesen Unternehmen weder unterstützt noch empfohlen. „Dynamic Island“ ist eine Marke von Apple Inc., „Spotify“ eine Marke von Spotify AB, „Discord“ eine Marke von Discord Inc., „YouTube“ eine Marke von Google LLC, „Windows“ eine Marke der Microsoft Corporation.</p>
     <p class="credits"><span>Founder &amp; Dev <strong>6Bitez</strong></span><span>Co-Founder &amp; Dev <strong>TekkMcs</strong></span></p>
   </footer>
