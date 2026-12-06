@@ -27,7 +27,7 @@ jobs:
       - name: Prepare site
         run: |
           mkdir -p _site
-          cp *.html style.css script.js _site/
+          cp *.html style.css script.js update.json _site/
           cp -r fonts _site/
           touch _site/.nojekyll
 

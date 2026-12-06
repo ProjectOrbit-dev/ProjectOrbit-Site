@@ -103,7 +103,7 @@
   const expRead = document.getElementById("exp-read");
   const expRisk = document.getElementById("exp-risk");
   const expDownload = document.getElementById("exp-download");
-  const EXP_FILE = "https://github.com/BossXbaby/ProjectOrbit/releases/latest/download/ProjectOrbit-Experimentell-Setup.exe";
+  const EXP_FILE = "https://github.com/ProjectOrbit-dev/ProjectOrbit-Site/releases/latest/download/ProjectOrbit-Experimentell-Setup.exe";
 
   function updateExpDownload() {
     const ok = expRead.checked && expRisk.checked;
@@ -162,7 +162,7 @@
     if (cached && Date.now() - cached.t < 10 * 60 * 1000) {
       showDownloads(cached.n);
     } else {
-      fetch("https://api.github.com/repos/BossXbaby/ProjectOrbit/releases?per_page=100")
+      fetch("https://api.github.com/repos/ProjectOrbit-dev/ProjectOrbit-Site/releases?per_page=100")
         .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
         .then((releases) => {
           const n = releases.reduce((sum, rel) => sum + rel.assets
