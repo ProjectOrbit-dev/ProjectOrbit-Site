@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Drittanbieter-Lizenzen · Project Orbit</title>
+  <meta name="description" content="Software, Dienste und Schriften von Dritten, die Project Orbit nutzt.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#1d3fd6">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3Cmask id='c' maskUnits='userSpaceOnUse'%3E%3Crect width='64' height='64' fill='%23fff'/%3E%3Cpath transform='rotate(-24 32 32)' d='M1,29 A31,11 0 0 0 63,29 L62.3,29 A30.3,5.6 0 0 1 1.7,29 Z' fill='%23000' stroke='%23000' stroke-width='3.2'/%3E%3C/mask%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%230b0d14'/%3E%3Ccircle cx='32' cy='32' r='16' fill='none' stroke='%23fff' stroke-width='6.4' mask='url(%23c)'/%3E%3Cpath transform='rotate(-24 32 32)' d='M1,29 A31,11 0 0 0 63,29 L62.3,29 A30.3,5.6 0 0 1 1.7,29 Z' fill='%231A6FE0'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a class="brand" href="index.html" aria-label="Project Orbit, zur Startseite">
+        <svg class="brand-logo" viewBox="0 0 64 64" aria-hidden="true">
+          <defs>
+            <mask id="orbit-cut" maskUnits="userSpaceOnUse">
+              <rect width="64" height="64" fill="#fff"/>
+              <path transform="rotate(-24 32 32)" d="M1,29 A31,11 0 0 0 63,29 L62.3,29 A30.3,5.6 0 0 1 1.7,29 Z" fill="#000" stroke="#000" stroke-width="3.2" stroke-linejoin="round"/>
+            </mask>
+          </defs>
+          <circle cx="32" cy="32" r="16" fill="none" stroke="#fff" stroke-width="6.4" mask="url(#orbit-cut)"/>
+          <path transform="rotate(-24 32 32)" d="M1,29 A31,11 0 0 0 63,29 L62.3,29 A30.3,5.6 0 0 1 1.7,29 Z" fill="#1A6FE0"/>
+        </svg>
+        <span>Project Orbit</span>
+      </a>
+      <a class="nav-cta nav-keep" href="index.html">← Zur Startseite</a>
+    </nav>
+  </header>
+
+  <main class="legal-page" id="inhalt">
+    <header>
+      <p class="kicker">Rechtliches</p>
+      <h1>Drittanbieter-<em>Lizenzen</em></h1>
+      <p class="lead">Project Orbit baut auf Software, Schriften und Diensten anderer auf. Hier stehen sie mit ihren Lizenzen. Danke an alle, die sie entwickeln.</p>
+    </header>
+
+
+    <section class="legal-card" aria-labelledby="l-app">
+      <h2 id="l-app">In der App enthaltene Bibliotheken</h2>
+      <p>Stand: Project Orbit 0.9.3. Lizenzangaben stammen aus den Metadaten der jeweiligen NuGet-Pakete.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Komponente</th><th scope="col">Urheber</th><th scope="col">Lizenz</th><th scope="col">Quelle</th></tr></thead>
+          <tbody>
+            <tr><td>.NET Desktop Runtime 10 (wird bei Bedarf vom Setup installiert)</td><td>Microsoft Corporation und .NET Foundation</td><td>MIT</td><td><a href="https://github.com/dotnet/runtime" target="_blank" rel="noopener">github.<wbr>com/<wbr>dotnet/<wbr>runtime</a></td></tr>
+            <tr><td>Microsoft.Extensions.DependencyInjection 10.0.0</td><td>Microsoft Corporation</td><td>MIT</td><td><a href="https://github.com/dotnet/runtime" target="_blank" rel="noopener">github.<wbr>com/<wbr>dotnet/<wbr>runtime</a></td></tr>
+            <tr><td>NAudio 2.2.1</td><td>Mark Heath &amp; Contributors</td><td>MIT</td><td><a href="https://github.com/naudio/NAudio" target="_blank" rel="noopener">github.<wbr>com/<wbr>naudio/<wbr>NAudio</a></td></tr>
+            <tr><td>QRCoder 1.6.0</td><td>Raffael Herrmann</td><td>MIT</td><td><a href="https://github.com/codebude/QRCoder" target="_blank" rel="noopener">github.<wbr>com/<wbr>codebude/<wbr>QRCoder</a></td></tr>
+            <tr><td>YoutubeExplode 6.6.4</td><td>Oleksii Holub (Tyrrrz)</td><td>MIT</td><td><a href="https://github.com/Tyrrrz/YoutubeExplode" target="_blank" rel="noopener">github.<wbr>com/<wbr>Tyrrrz/<wbr>YoutubeExplode</a></td></tr>
+            <tr><td>Microsoft.Web.WebView2 SDK 1.0.2903.40</td><td>Microsoft Corporation</td><td>BSD-artige Lizenz von Microsoft (laut Lizenzdatei des Pakets)</td><td><a href="https://aka.ms/webview" target="_blank" rel="noopener">aka.<wbr>ms/<wbr>webview</a></td></tr>
+            <tr><td>Microsoft Edge WebView2 Runtime (Teil von Windows bzw. separat von Microsoft, nicht im Installer enthalten)</td><td>Microsoft Corporation</td><td>Lizenzbedingungen von Microsoft</td><td><a href="https://developer.microsoft.com/microsoft-edge/webview2/" target="_blank" rel="noopener">developer.<wbr>microsoft.<wbr>com</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="legal-card" aria-labelledby="l-fan">
+      <h2 id="l-fan">Nur experimentelle Ausgabe: Lüfter-Helfer</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Komponente</th><th scope="col">Urheber</th><th scope="col">Lizenz</th><th scope="col">Quelle</th></tr></thead>
+          <tbody>
+            <tr><td>LibreHardwareMonitorLib 0.9.6</td><td>LibreHardwareMonitor-Mitwirkende</td><td>MPL 2.0</td><td><a href="https://github.com/LibreHardwareMonitor/LibreHardwareMonitor" target="_blank" rel="noopener">github.<wbr>com/<wbr>LibreHardwareMonitor</a></td></tr>
+            <tr><td>DiskInfoToolkit 1.1.2</td><td>DiskInfoToolkit-Mitwirkende</td><td>MPL 2.0</td><td><a href="https://github.com/Blacktempel/DiskInfoToolkit" target="_blank" rel="noopener">github.<wbr>com/<wbr>Blacktempel/<wbr>DiskInfoToolkit</a></td></tr>
+            <tr><td>RAMSPDToolkit-NDD 1.4.2</td><td>RAMSPDToolkit-Mitwirkende</td><td>MPL 2.0</td><td><a href="https://github.com/Blacktempel/RAMSPDToolkit" target="_blank" rel="noopener">github.<wbr>com/<wbr>Blacktempel/<wbr>RAMSPDToolkit</a></td></tr>
+            <tr><td>HidSharp 2.6.4</td><td>James F. Bellinger</td><td>Apache 2.0</td><td><a href="https://software.seekye.com/hidsharp" target="_blank" rel="noopener">software.<wbr>seekye.<wbr>com/<wbr>hidsharp</a></td></tr>
+            <tr><td>Mono.Posix.NETStandard 1.0.0</td><td>Microsoft</td><td>Lizenz laut <a href="https://go.microsoft.com/fwlink/?linkid=869050" target="_blank" rel="noopener">Lizenzhinweis des Pakets</a> <mark class="ph">Lizenzname zu prüfen</mark></td><td><a href="https://www.nuget.org/packages/Mono.Posix.NETStandard/1.0.0" target="_blank" rel="noopener">nuget.<wbr>org</a></td></tr>
+            <tr><td>System.*-Bibliotheken von Microsoft (z. B. System.Management, System.IO.Ports)</td><td>Microsoft Corporation</td><td>MIT (.NET-Projekt)</td><td><a href="https://github.com/dotnet/runtime" target="_blank" rel="noopener">github.<wbr>com/<wbr>dotnet/<wbr>runtime</a></td></tr>
+            <tr><td>PawnIO (Treiber, wird <strong>nicht</strong> mitgeliefert, du installierst ihn selbst)</td><td>namazso</td><td>GPL-2.0 oder später, mit einer Ausnahme für Programme, die nur über die Geräteschnittstelle mit dem Treiber sprechen</td><td><a href="https://github.com/namazso/PawnIO" target="_blank" rel="noopener">github.<wbr>com/<wbr>namazso/<wbr>PawnIO</a>, <a href="https://pawnio.eu" target="_blank" rel="noopener">pawnio.eu</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="legal-card" aria-labelledby="l-ffmpeg">
+      <h2 id="l-ffmpeg">Auf Wunsch nachgeladen: ffmpeg</h2>
+      <p>ffmpeg ist <strong>nicht</strong> in Project Orbit enthalten. Erst wenn du im Fenster „Werkzeuge“ auf „ffmpeg laden“ klickst, lädt die App den unveränderten Windows-Build von BtbN von GitHub herunter und startet ihn als eigenes Programm. Ein bereits vorhandenes ffmpeg im PATH wird ebenfalls genutzt.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Komponente</th><th scope="col">Urheber</th><th scope="col">Lizenz</th><th scope="col">Quelle</th></tr></thead>
+          <tbody>
+            <tr><td>FFmpeg (Windows-Build „win64-gpl“ von BtbN)</td><td>FFmpeg-Entwickler</td><td>GNU GPL bzw. LGPL (<a href="https://ffmpeg.org/legal.html" target="_blank" rel="noopener">ffmpeg.<wbr>org/<wbr>legal.<wbr>html</a>)</td><td><a href="https://ffmpeg.org" target="_blank" rel="noopener">ffmpeg.<wbr>org</a>, <a href="https://github.com/BtbN/FFmpeg-Builds" target="_blank" rel="noopener">github.<wbr>com/<wbr>BtbN/<wbr>FFmpeg-Builds</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="legal-card" aria-labelledby="l-dienste">
+      <h2 id="l-dienste">Dienste, mit denen die App sich verbindet</h2>
+      <p>Diese Dienste sind nicht Teil von Project Orbit. Project Orbit ist mit keinem von ihnen verbunden und wird von ihnen nicht unterstützt. Was dabei übertragen wird, steht in der <a href="datenschutz.html#app">Datenschutzerklärung</a>.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Dienst</th><th scope="col">Anbieter</th><th scope="col">Bedingungen</th></tr></thead>
+          <tbody>
+            <tr><td>Spotify Web API (nur Experimentell)</td><td>Spotify AB</td><td><a href="https://developer.spotify.com/terms" target="_blank" rel="noopener">Spotify Developer Terms</a></td></tr>
+            <tr><td>YouTube-Download (Werkzeuge)</td><td>Google Ireland Limited / Google LLC</td><td><a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">Nutzungsbedingungen von YouTube</a></td></tr>
+            <tr><td>Songtexte über LRCLIB</td><td>LRCLIB</td><td><a href="https://lrclib.net" target="_blank" rel="noopener">lrclib.<wbr>net</a> <mark class="ph">Bedingungen zu prüfen</mark></td></tr>
+            <tr><td>Wetter und Ortssuche</td><td>Open-Meteo</td><td>Daten unter <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Wetterdaten von <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo.com</a>; das Wetter-Widget nennt die Quelle „open-meteo.com“.</td></tr>
+            <tr><td>Krypto-Kurse (Kurs-Widget)</td><td>CoinGecko</td><td>Kursdaten von <a href="https://www.coingecko.com" target="_blank" rel="noopener">CoinGecko</a>; es gelten die Nutzungsbedingungen von CoinGecko <mark class="ph">[Prüfen: Bedingungen der kostenlosen CoinGecko-API und nötige Quellenangabe]</mark></td></tr>
+            <tr><td>Aktien- und Ersatz-Kurse (Kurs-Widget)</td><td>Yahoo Finance</td><td>Kursdaten von <a href="https://finance.yahoo.com" target="_blank" rel="noopener">Yahoo Finance</a> <mark class="ph">[Prüfen: Die App nutzt eine nicht offiziell dokumentierte Schnittstelle von Yahoo; ob das nach den Yahoo-Nutzungsbedingungen erlaubt ist]</mark></td></tr>
+            <tr><td>Zeitabgleich per NTP</td><td>Physikalisch-Technische Bundesanstalt (PTB)</td><td><a href="https://www.ptb.de/" target="_blank" rel="noopener">ptb.<wbr>de</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="legal-card" aria-labelledby="l-web">
+      <h2 id="l-web">Website</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Komponente</th><th scope="col">Urheber</th><th scope="col">Lizenz</th><th scope="col">Quelle</th></tr></thead>
+          <tbody>
+            <tr><td>Schrift „Inter“ (lokal eingebunden)</td><td>© 2020 The Inter Project Authors</td><td>SIL Open Font License 1.1 (<a href="fonts/OFL-Inter.txt">Lizenztext</a>)</td><td><a href="https://github.com/rsms/inter" target="_blank" rel="noopener">github.<wbr>com/<wbr>rsms/<wbr>inter</a></td></tr>
+            <tr><td>Schrift „Instrument Serif“ (lokal eingebunden)</td><td>© 2022 The Instrument Serif Project Authors</td><td>SIL Open Font License 1.1 (<a href="fonts/OFL-InstrumentSerif.txt">Lizenztext</a>)</td><td><a href="https://github.com/Instrument/instrument-serif" target="_blank" rel="noopener">github.<wbr>com/<wbr>Instrument/<wbr>instrument-serif</a></td></tr>
+            <tr><td>Discord-Logo im Community-Bereich</td><td>Discord Inc.</td><td>Marke von Discord Inc., genutzt als Link zu unserem Server <mark class="ph">Markenrichtlinien prüfen</mark></td><td><a href="https://discord.com/branding" target="_blank" rel="noopener">discord.<wbr>com/<wbr>branding</a></td></tr>
+            <tr><td>Hosting</td><td>GitHub, Inc.</td><td>GitHub Pages</td><td><a href="https://docs.github.com/de/pages" target="_blank" rel="noopener">docs.<wbr>github.<wbr>com</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Die Website nutzt keine weiteren Bibliotheken; HTML, CSS und JavaScript sind selbst geschrieben.</p>
+    </section>
+
+    <section class="legal-card" aria-labelledby="l-tools">
+      <h2 id="l-tools">Werkzeuge zum Bauen</h2>
+      <p>Die Installer werden mit <a href="https://jrsoftware.org/isinfo.php" target="_blank" rel="noopener">Inno Setup</a> erstellt. Copyright © 1997–2026 Jordan Russell, Teile Copyright © 2000–2026 Martijn Laan. Lizenz: <a href="https://jrsoftware.org/files/is/license.txt" target="_blank" rel="noopener">Inno Setup License</a>.</p>
+      <p>Ab Version 0.7.5 liegt allen Installern die Datei <code>THIRD-PARTY-NOTICES.txt</code> mit den vollständigen Lizenztexten der mitgelieferten Komponenten bei; sie wird in den Programmordner installiert.</p>
+    </section>
+
+    <section class="legal-card" aria-labelledby="l-marken">
+      <h2 id="l-marken">Marken</h2>
+      <p>„Dynamic Island“ ist eine Marke von Apple Inc., „Spotify“ eine Marke von Spotify AB, „Discord“ eine Marke von Discord Inc., „YouTube“ eine Marke von Google LLC, „Windows“, „.NET“ und „WebView2“ sind Marken der Microsoft Corporation. Project Orbit ist mit keinem dieser Unternehmen verbunden.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <nav aria-label="Rechtliches">
+      <ul class="legal-links">
+        <li><a href="datenschutz.html">Datenschutz</a></li>
+        <li><a href="nutzungsbedingungen.html">Nutzungsbedingungen</a></li>
+        <li><a href="lizenzen.html" aria-current="page">Drittanbieter-Lizenzen</a></li>
+        <li><a href="sicherheit.html">Sicherheit</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+    <p><strong>Project Orbit</strong> · Version 0.9.3 · kostenlos</p>
+    <p class="small marks">Project Orbit ist ein unabhängiges Projekt und steht in keiner Verbindung zu Apple, Spotify, Discord, Google oder Microsoft; es wird von diesen Unternehmen weder unterstützt noch empfohlen. „Dynamic Island“ ist eine Marke von Apple Inc., „Spotify“ eine Marke von Spotify AB, „Discord“ eine Marke von Discord Inc., „YouTube“ eine Marke von Google LLC, „Windows“ eine Marke der Microsoft Corporation.</p>
+    <p class="credits"><span>Founder &amp; Dev <strong>6Bitez</strong></span><span>Co-Founder &amp; Dev <strong>TekkMcs</strong></span></p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,7 @@
+# Lokal, nie committen
+CLAUDE.md
+.claude/
+RECHTLICHE-CHECKLISTE.md
+.wrangler/
+node_modules/
+.dev.vars

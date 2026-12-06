@@ -1,0 +1,17 @@
+name = "orbit-rating"
+main = "rating-worker.js"
+compatibility_date = "2025-06-01"
+workers_dev = true
+preview_urls = false
+
+# Vor dem ersten Deploy:
+#   npx wrangler login
+#   npx wrangler kv namespace create RATINGS   -> id unten eintragen
+#   npx wrangler secret put SALT               -> lange Zufallszeichenkette eingeben
+#   npx wrangler deploy
+# Die ausgegebene Adresse (https://orbit-rating.<name>.workers.dev) kommt in
+# index.html in data-api am Element #rating.
+
+[[kv_namespaces]]
+binding = "RATINGS"
+id = "c1ac8d7c65824b9a8a445367b927302b"
