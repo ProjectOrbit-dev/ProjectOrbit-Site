@@ -82,7 +82,7 @@
               <button role="tab" aria-selected="false" data-tab="erinnern" title="Erinnern">🔔</button>
               <button role="tab" aria-selected="false" data-tab="ablage" title="Ablage">📦</button>
               <button role="tab" aria-selected="false" data-tab="system" title="System">🖥</button>
-              <button role="tab" aria-selected="false" data-tab="rec" title="Rec">⏺</button>
+              <button role="tab" aria-selected="false" data-tab="rec" title="Schnell">📷</button>
             </div>
 
             <div class="panel is-active" data-panel="musik" role="tabpanel">
@@ -139,9 +139,9 @@
             </div>
 
             <div class="panel" data-panel="rec" role="tabpanel">
-              <p class="p-label">Systemton aufnehmen</p>
-              <p class="p-hint">Alles, was aus den Lautsprechern kommt, ohne Mikrofon, als WAV nach <code>Musik\Project Orbit</code>.</p>
-              <button class="rec-btn" id="rec-btn"><span class="rec-dot"></span> Aufnahme starten</button>
+              <p class="p-label">Schnell</p>
+              <p class="p-hint">Screenshot oder Ausschnitt als PNG nach <code>Bilder\Project Orbit</code>, Bildschirm-Video als MP4 nach <code>Videos\Project Orbit</code>.</p>
+              <button class="rec-btn" id="rec-btn"><span class="rec-dot"></span> Video starten</button>
             </div>
           </div>
         </div>
@@ -190,9 +190,19 @@
           <p>Uhr und Datum, Akku, CPU und RAM, Systemlautstärke, WLAN und Bluetooth an/aus. Dazu der Mikro-Mute für alle Apps und Abkürzungen zu Nachtlicht und Energie.</p>
         </article>
         <article class="card reveal">
-          <div class="card-icon" aria-hidden="true">⏺</div>
-          <h3>Rec</h3>
-          <p>Nimmt den Systemton auf und schneidet ihn direkt in der Insel zu. Dazu Screenshots (ganzer Bildschirm oder Bereich) und Bildschirmvideos als MP4. Die Insel selbst ist auf Bildern und Videos ausgeblendet.</p>
+          <div class="card-icon" aria-hidden="true">📷</div>
+          <h3>Schnell</h3>
+          <p>Screenshot vom ganzen Bildschirm oder einem Ausschnitt, Bildschirm-Video als MP4 und eigene Knöpfe für Programme, Dateien oder Links. Die Insel selbst ist auf Bildern und Videos ausgeblendet.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true">⏱</div>
+          <h3>Dashboard &amp; Apps</h3>
+          <p>Fokus-Timer mit Live-Aktivität in der Insel und ein App-Raster zum schnellen Starten; lange Namen brechen um, statt abgeschnitten zu werden.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true">🛠</div>
+          <h3>Werkzeuge</h3>
+          <p>Eigenes Fenster zum Umwandeln von Bildern, Audio und Video und zum YouTube-Download als MP4 oder nur Ton. Die neue Datei landet neben dem Original.</p>
         </article>
         <article class="card reveal">
           <div class="card-icon" aria-hidden="true">⋯</div>
@@ -228,7 +238,7 @@
           <p class="kicker">Desktop-Widgets</p>
           <h3 class="h3-big">Kleine Helfer, <em>frei platziert.</em></h3>
           <ul class="pills">
-            <li>Uhr</li><li>Weltuhr</li><li>Wetter</li><li>Krypto &amp; Aktien</li><li>To-do</li><li>Foto</li><li>Akku</li><li>Timer</li><li>PC-Stats</li><li>Eigene Widgets</li>
+            <li>Uhr</li><li>Tagesuhr</li><li>Weltuhr</li><li>Kalender</li><li>Wetter</li><li>Luftqualität</li><li>Krypto &amp; Aktien</li><li>To-do</li><li>Countdown</li><li>Fokus-Timer</li><li>Musik (Vinyl)</li><li>Systemmonitor</li><li>Schnellschalter</li><li>Foto</li><li>Akku</li><li>Timer</li><li>Eigene Widgets</li>
           </ul>
           <p>Ziehen zum Verschieben, Rechtsklick zum Schließen. Sie übernehmen Theme, Deckkraft und Rand der Insel. Von jedem Widget höchstens zwei gleichzeitig.</p>
         </article>
@@ -245,20 +255,40 @@
     <section class="section">
       <div class="grid two">
         <article class="card tall reveal">
-          <p class="kicker">Orbit-Taskleiste <span class="tag-new">Neu</span></p>
+          <p class="kicker">Orbit-Taskleiste</p>
           <h3 class="h3-big">Deine Taskleiste, <em>im Stil der Insel.</em></h3>
           <ul class="pills">
             <li>Mini-Player</li><li>Wetter</li><li>Angeheftete Apps</li><li>Offene Fenster</li><li>CPU &amp; RAM</li><li>Akku</li><li>Lautstärke</li><li>Uhr</li>
           </ul>
-          <p>Ersetzt auf Wunsch die Windows-Taskleiste: schwebend, als Dock oder über die ganze Breite, mit eigener Länge, Höhe, Ecken, Deckkraft und Farben. Jeder Baustein ist einzeln abschaltbar. Beim Beenden kommt die Windows-Taskleiste zurück.</p>
+          <p>Ersetzt auf Wunsch die Windows-Taskleiste: in den Stilen Notch, Island oder Dock, unten, links oder rechts, auf Wunsch auf jedem Monitor, mit eigener Länge, Höhe, Ecken, Deckkraft und Farben. Jeder Baustein ist einzeln abschaltbar. Beim Beenden kommt die Windows-Taskleiste zurück.</p>
         </article>
         <article class="card tall reveal">
-          <p class="kicker">Reactive Orbit <span class="tag-new">Neu</span></p>
+          <p class="kicker">Reactive Orbit</p>
           <h3 class="h3-big">Die Insel reagiert <em>auf deinen PC.</em></h3>
           <ul class="pills">
             <li>Leuchten im Takt</li><li>Pegel-Balken</li><li>Titelwechsel</li><li>Kopfhörer</li><li>Downloads</li><li>Akku</li><li>CPU-Last</li>
           </ul>
           <p>Leuchten und Meldungen passend zu dem, was gerade passiert, mit eigenen Farben und Tönen. Alles einzeln schaltbar, mit Vorschau-Knopf.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- STARTMENUE + DIKTAT -->
+    <section class="section">
+      <div class="grid two">
+        <article class="card tall reveal">
+          <p class="kicker">Startmenü &amp; Alt+Tab <span class="tag-new">Neu</span></p>
+          <h3 class="h3-big">Windows-Taste und Alt+Tab, <em>im Orbit-Look.</em></h3>
+          <ul class="pills">
+            <li>Startmenü mit Suche</li><li>Oft genutzte Apps</li><li>Zuletzt verwendet</li><li>Cover-Flow</li><li>Live-Ansicht</li>
+          </ul>
+          <p>Auf Wunsch öffnet die Windows-Taste ein Startmenü mit der Insel-Animation „Pyramide“, und Alt+Tab zeigt deine Fenster als Cover-Flow oder flache Live-Ansicht. Beides ist beim ersten Start aus und einzeln einschaltbar.</p>
+        </article>
+        <article class="card tall reveal">
+          <p class="kicker">Diktat <span class="tag-new">Neu</span></p>
+          <h3 class="h3-big">Sprechen statt tippen, <em>in jedem Fenster.</em></h3>
+          <pre class="code"><code>Strg + Alt + D</code></pre>
+          <p>Startet und stoppt das Diktat; der Text landet im aktiven Fenster, die Zwischenablage bleibt unberührt. Nutzt die Spracherkennung von Windows, dafür muss dort die Online-Spracherkennung an sein (<a href="datenschutz.html#app">Datenschutz</a>).</p>
         </article>
       </div>
     </section>
@@ -271,7 +301,7 @@
         <ul class="pills">
           <li>Sonnenglut</li><li>Nordlicht</li><li>Mitternachtsblau</li><li>Marsstaub</li><li>Goldene Finsternis</li><li>Eiskomet</li><li>Neon Puls</li>
         </ul>
-        <p>Sieben animierte Weltraum-Wallpaper hinter den Desktop-Symbolen, mit eigenem Tab in der Insel. Ein Klick wechselt das Bild sofort. Pausiert von selbst bei Vollbild-Apps, verdecktem Desktop und im Akkubetrieb; beim Beenden kommt dein normales Hintergrundbild zurück.</p>
+        <p>Sieben animierte Weltraum-Wallpaper hinter den Desktop-Symbolen, mit eigenem Tab in der Insel, oder eigene Hintergründe aus Bild, Verlauf oder Video. Ein Klick wechselt das Bild sofort. Pausiert von selbst bei Vollbild-Apps, verdecktem Desktop und im Akkubetrieb; beim Beenden kommt dein normales Hintergrundbild zurück.</p>
       </article>
     </section>
 
@@ -328,7 +358,7 @@
         <div>
           <p class="kicker">Privatsphäre</p>
           <h2>Kein Konto, kein Tracking, <em>keine Werbung.</em></h2>
-          <p>Deine Einstellungen, Aufnahmen und der Clipboard-Verlauf liegen lokal auf deinem PC, in <code>%LOCALAPPDATA%\Project Orbit</code> und deinen Ordnern für Musik, Bilder und Videos. Uns erreichen diese Daten nicht. Einige Funktionen verbinden sich aber mit Diensten Dritter: Spotify (experimentell), Songtexte, Wetter, Krypto- und Aktienkurse, eigene Web-Widgets, der Zeitabgleich mit der PTB, der YouTube-Download und das optionale Laden von ffmpeg. Was dabei übertragen wird, steht in der <a href="datenschutz.html#app">Datenschutzerklärung</a>.</p>
+          <p>Deine Einstellungen, Aufnahmen und der Clipboard-Verlauf liegen lokal auf deinem PC, in <code>%LOCALAPPDATA%\Project Orbit</code> und deinen Ordnern für Musik, Bilder und Videos. Uns erreichen diese Daten nicht. Einige Funktionen verbinden sich aber mit Diensten Dritter: Songtexte, Wetter und Luftqualität, Krypto- und Aktienkurse, eigene Web-Widgets, der Zeitabgleich mit der PTB, der YouTube-Download, das optionale Laden von ffmpeg, die Update-Prüfung und das Diktat über die Spracherkennung von Windows. Was dabei übertragen wird, steht in der <a href="datenschutz.html#app">Datenschutzerklärung</a>.</p>
         </div>
         <ul class="checks">
           <li>Keine Telemetrie, keine Absturzberichte, keine Werbung (geprüft im Quellcode von 0.9.4)</li>
@@ -505,7 +535,7 @@
       <div class="section-head reveal">
         <p class="kicker">Changelog</p>
         <h2>Was ist <em>neu?</em></h2>
-        <p>Alle Änderungen der letzten Versionen, für Standard und Experimentell.</p>
+        <p>Die Änderungen der letzten fünf Versionen, für Standard und Experimentell.</p>
       </div>
 
       <div class="changelog reveal">
@@ -524,6 +554,7 @@
               <li><strong>Orbit Horizon:</strong> eigene Hintergründe aus Bild, Verlauf oder Video, mit einstellbaren Bildern pro Sekunde und Tempo.</li>
               <li>Neu: <strong>Diktat</strong> (<kbd>Strg</kbd> + <kbd>Alt</kbd> + <kbd>D</kbd>) mit Orbit-Diktat oder Windows-Diktat; nutzt die Spracherkennung von Windows (siehe <a href="datenschutz.html#app">Datenschutz</a>).</li>
               <li>Neu: <strong>Update-Hinweise:</strong> Die Insel meldet, wenn es eine neue Version gibt (unter ⚙ → Über abschaltbar).</li>
+              <li>Nachgebessert am 07.12.2026: Eingeschaltetes <strong>Startmenü und Alt+Tab</strong> funktionieren jetzt direkt nach dem Start von Project Orbit, nicht erst nach einer Änderung in den Einstellungen. Die <strong>Update-Hinweise</strong> kommen von dieser Website.</li>
               <li>Entfernt: der <strong>Spotify-Tab mit Anmeldung</strong> (Playlists, Suche, Warteschlange). Der Musik-Tab steuert Spotify weiter: Titel, Cover, Play/Pause, Vor/Zurück. Das Experimentell-Setup fragt nicht mehr nach einer Spotify-Client-ID.</li>
             </ul>
             <p class="cl-note">Nur Standard / nur Experimentell: keine eigenen Änderungen; Experimentell behält den Lüfter-Tab.</p>
@@ -602,251 +633,6 @@
           </div>
         </details>
 
-        <details>
-          <summary><span class="ver">0.8.0</span><span class="date">02.12.2026</span></summary>
-          <div class="cl-body">
-            <h4>Beide Ausgaben</h4>
-            <ul>
-              <li>Neu: <strong>Werkzeuge im eigenen Fenster</strong> (neues Icon in der Insel, Stil wie die Einstellungen).
-                <ul>
-                  <li><strong>Umwandeln:</strong> Bilder, Audio und Video per Ziehen oder Klick, auch mehrere Dateien auf einmal. Ohne Zusatz: PNG, JPG, BMP, GIF, TIFF, JXR sowie MP3, WAV, M4A, WMA (auch Ton aus Videos). Mit ffmpeg (ein Klick, optional): zusätzlich WEBP, ICO, FLAC, OGG, OPUS, AIFF und Video als MP4, MKV, WEBM, MOV, AVI und animiertes GIF.</li>
-                  <li><strong>YouTube-Download:</strong> MP4 in bester Qualität oder nur der Ton (MP3, M4A, WAV, FLAC, OPUS), mit Fortschritt und Abbrechen. Bitte nur Videos laden, für die du die Rechte hast.</li>
-                </ul>
-              </li>
-              <li>Neu: <strong>Aufklapplisten und Fortschrittsbalken im Insel-Stil</strong> (abgerundet, dunkles Menü, weicher Hover).</li>
-              <li>Lizenzhinweise um YoutubeExplode und einen Hinweis zu ffmpeg ergänzt.</li>
-            </ul>
-            <p class="cl-note">Nur Standard / nur Experimentell: keine eigenen Änderungen.</p>
-          </div>
-        </details>
-
-        <details>
-          <summary><span class="ver">0.7.5</span><span class="date">01.12.2026</span></summary>
-          <div class="cl-body">
-            <h4>Beide Ausgaben</h4>
-            <ul>
-              <li>Neu: <strong>Eigenes Einstellungsfenster.</strong> Das Zahnrad bleibt in der Insel, öffnet aber ein Fenster im Stil der Insel mit Kategorien links (Aussehen, Form &amp; Größe, Icons, Partikel, Töne &amp; Mikrofon, Verhalten, Über).</li>
-              <li>Neu: <strong>Eigene Tab-Icons.</strong> Größe einstellbar (70–180 %), je Tab ein anderes Icon: Windows-Symbole, zehn neue Vektor-Icons (Orbit, Vinyl, Rakete, Herz, Stern, Blitz, Blatt, Mond, Krone, Flamme) oder ein eigenes Bild.</li>
-              <li>Neu: <strong>Mehr Partikel:</strong> neben Schnee auch Blätter, Herzen, Sterne, Blasen, Konfetti und Regen; auf Wunsch auch bei zugeklappter Insel.</li>
-              <li>Neu: <strong>Liquid Glass:</strong> Hintergrund verschwommen und farbkräftig, Insel nur leicht getönt, gläserner Lichtrand.</li>
-              <li>Neu: <strong>Cover-Look im Musik-Tab</strong> (Knopf oben rechts): Die Insel färbt sich live nach dem Cover des laufenden Songs und gleitet beim Songwechsel weich zur neuen Farbe. Ausgeklappt liegt das Cover verschwommen im Hintergrund. Zugeklappt, als Strich und minimiert trägt die Insel ebenfalls die Cover-Farben; die anderen Tabs bleiben im Design.</li>
-              <li>Neu: <strong>Zum Strich, wenn ein Programm dahinter liegt.</strong> Die zugeklappte Insel wird zu einem kleinen Strich, Maus drüber klappt sie normal auf (unter ⚙ → Verhalten abschaltbar).</li>
-              <li>Neu: <strong>„Dateien hier ablegen“-Box</strong> beim Ziehen von Dateien auf die Insel.</li>
-              <li>Neu: <strong>Weiches Scrollen</strong> in allen Listen.</li>
-              <li>Neu: <strong>Regler ziehen weiter</strong>, solange die linke Maustaste gedrückt ist, auch wenn die Maus vom Regler abrutscht.</li>
-              <li>Die <strong>minimierte Pille</strong> trägt die Farben der Insel statt Schwarz.</li>
-              <li><strong>Rec-Tab:</strong> Ton und Bildschirm jetzt oben und unten statt links und rechts (mehr Platz für beide).</li>
-              <li>Neu: <strong>Atomzeit-Abgleich abschaltbar</strong> (⚙ → Verhalten). Aus = keine Verbindung zur PTB (ptb.de), die Uhr zeigt dann die PC-Uhr.</li>
-              <li><strong>Lizenzhinweise:</strong> Die Hinweise zu mitgelieferten Bibliotheken (<code>THIRD-PARTY-NOTICES.txt</code>) werden mit installiert und liegen im Programmordner.</li>
-            </ul>
-            <h4>Nur Experimentell</h4>
-            <ul>
-              <li>Überarbeitete Warnungen beim Installieren, bei jedem Start und im Lüfter-Tab: klarer, dass man Einstellungen selbst und auf eigenes Risiko vornimmt; die Haftung richtet sich nach den gesetzlichen Vorschriften und den <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a>.</li>
-            </ul>
-          </div>
-        </details>
-
-        <details>
-          <summary><span class="ver">0.7.0</span><span class="date">01.12.2026</span></summary>
-          <div class="cl-body">
-            <h4>Beide Ausgaben</h4>
-            <ul>
-              <li><strong>Neuer Name: Project Orbit.</strong> Überall in der App: Programm, Startmenü- und Desktop-Verknüpfung, Programmordner, Setup-Dateien (ProjectOrbit-Standard-Setup.exe, ProjectOrbit-Experimentell-Setup.exe), Fenstertitel, Warnungen und Einstellungen.</li>
-              <li><strong>Nichts geht verloren:</strong> Beim ersten Start übernimmt Project Orbit automatisch alle Daten der vorherigen Version (Einstellungen, Design, Spotify-Anmeldung, Wecker, To-dos, Clipboard, Ablage) sowie die Ordner für Aufnahmen, Screenshots und Videos. Der Autostart wird umgestellt. Das Setup ersetzt die alte Installation und räumt alten Programmordner und alte Verknüpfungen weg.</li>
-            </ul>
-            <p class="cl-note">Nur Standard / nur Experimentell: keine eigenen Änderungen.</p>
-          </div>
-        </details>
-
-        <details>
-          <summary><span class="ver">0.6.0</span><span class="date">30.11.2026</span></summary>
-          <div class="cl-body">
-            <h4>Beide Ausgaben</h4>
-            <ul>
-              <li>Neu: <strong>Rec-Tab in zwei Spalten.</strong> Links wie bisher Ton aufnehmen, anhören und zuschneiden; rechts <strong>Bildschirm</strong>: Screenshot des ganzen Hauptmonitors, <strong>Bereich…</strong> (Rahmen mit der Maus aufziehen, Größe in Pixeln wird angezeigt, Esc bricht ab) und <strong>Video</strong> als MP4 (H.264, 30 Bilder/s, mit Mauszeiger, wahlweise mit Systemton als AAC). Screenshots landen im Bilder-Ordner und in der Zwischenablage, Videos im Videos-Ordner. Insel und Widgets sind auf Bildern und Videos automatisch ausgeblendet. Unten die letzten Bilder und Videos, Doppelklick öffnet.</li>
-              <li><strong>Flüssigeres Menü:</strong> Abfragen, die bisher auf dem Bedien-Thread liefen und das Menü mehrmals pro Sekunde kurz stocken ließen, laufen jetzt im Hintergrund oder seltener: Mikrofon-Prüfung (alle 2 s, ~10 ms) im Hintergrund; Suche der Audio-Sitzung für die App-Lautstärke (~15 ms, Musik- und Spotify-Tab) im Hintergrund, Prozessnamen werden gemerkt; Systemlautstärke: die Verbindung zum Gerät bleibt offen (vorher bei jedem Lesen und jeder Reglerbewegung neu aufgebaut, ~8 ms), gelesen wird im Hintergrund.</li>
-              <li><strong>Weniger Arbeit bei zugeklappter Insel:</strong> Sekunden-Uhr, CPU/RAM-Anzeige, Spotify-Abfrage sowie Musik-Zeit, Wellenform, Liedtext und Lautstärke werden nur aktualisiert, wenn die Insel offen ist. Beim Aufklappen kommt sofort ein frischer Stand.</li>
-              <li>Aufgeräumt: überflüssige Verweise entfernt.</li>
-            </ul>
-            <p class="cl-note">Nur Standard / nur Experimentell: keine eigenen Änderungen.</p>
-          </div>
-        </details>
-
-        <details>
-          <summary><span class="ver">0.5.3</span><span class="date">30.11.2026</span></summary>
-          <div class="cl-body">
-            <h4>Beide Ausgaben</h4>
-            <ul>
-              <li>Fix Pyramide: An den Seiten der Insel erschienen dunkle, falsch herum gewölbte Kanten wie ein Rahmen. Die Kehlen sind jetzt Teil der Inselform selbst: gleiche Farbe, gleicher Verlauf und Glanz, keine Nahtstellen mehr, und sie wölben sich richtig nach innen in die Bildschirmkante.</li>
-            </ul>
-            <p class="cl-note">Nur Standard / nur Experimentell: keine eigenen Änderungen.</p>
-          </div>
-        </details>
-
-        <details>
-          <summary><span class="ver">0.5.2</span><span class="date">30.11.2026</span></summary>
-          <div class="cl-body">
-            <h4>Beide Ausgaben</h4>
-            <ul>
-              <li>Neu in ⚙ unter „Aufklapp-Animation“: <strong>Pyramide</strong> als Alternative zur Feder. Beim Drüberfahren breiten sich zuerst die Kanten weit an der Bildschirmkante aus (wie der Fuß einer Pyramide), danach wächst die Insel in die Tiefe und die Kanten ziehen sich weich zurück; am Ende sieht die Insel aus wie immer. Wirkt nur bei Form „Bündig an der Bildschirmkante“ und bringt einen fließenden Übergang zur Kante mit (runde Kehlen links und rechts). Beim Zuklappen läuft sie abgeschwächt rückwärts.</li>
-            </ul>
-            <p class="cl-note">Nur Standard / nur Experimentell: keine eigenen Änderungen.</p>
-          </div>
-        </details>
-
-        <details>
-          <summary><span class="ver">0.5.1</span><span class="date">30.11.2026</span></summary>
-          <div class="cl-body">
-            <h4>Beide Ausgaben</h4>
-            <ul>
-              <li>Neu in ⚙ unter „Position“: Insel <strong>oben</strong> oder <strong>unten</strong> (über der Taskleiste). Unten klappt sie nach oben auf, „bündig“ klebt sie an der unteren Kante, die Pfeile zum Minimieren zeigen nach unten.</li>
-            </ul>
-            <p class="cl-note">Nur Standard / nur Experimentell: keine eigenen Änderungen.</p>
-          </div>
-        </details>
-
-        <details>
-          <summary><span class="ver">0.5.0</span><span class="date">30.11.2026</span></summary>
-          <div class="cl-body">
-            <h4>Beide Ausgaben</h4>
-            <ul>
-              <li><strong>Feinere Animationen:</strong> neue Einträge (Wecker, To-do, Clipboard, Aufnahmen) gleiten weich herein; CPU- und RAM-Anzeige fahren beim Öffnen von 0 auf ihren Wert und gleiten danach zu neuen Werten; Knöpfe, Tabs und Listeneinträge blenden den Hover weich ein und aus und geben beim Drücken leicht nach.</li>
-              <li><strong>Tooltips</strong> (wenn die Maus länger auf einer Funktion bleibt): dunkel, abgerundet, mit Schatten und weichem Einblenden statt des Windows-Standardkastens.</li>
-              <li><strong>Uhr mit Sekunden nach Atomzeit</strong> im System-Tab und im Uhr-Widget: Abgleich mit der PTB (Braunschweig, dieselbe Quelle wie atomuhr.de) beim Start und alle 30 Minuten; jede Ziffer rollt beim Wechsel weich nach oben. Darunter steht, wie weit die PC-Uhr abweicht.</li>
-              <li><strong>Aufnahmen anhören und zuschneiden</strong> im Rec-Tab: Wellenform, Bereich markieren oder an den Griffen ziehen, Auswahl abspielen (Leertaste), „Zuschneiden &amp; speichern“ legt eine neue WAV an („… (Schnitt).wav“, mit kurzer Ein-/Ausblendung gegen Knackser). Das Original bleibt.</li>
-              <li><strong>Widgets als Checkboxen</strong> im Tab „Mehr“: Haken = anzeigen, Haken weg = schließen, „+“ = zweites Fenster (höchstens 2). Neue Widgets erscheinen leicht versetzt statt übereinander.</li>
-              <li><strong>Wecker mit genauer Uhrzeit:</strong> Umschalter „Timer“ / „Wecker (Uhrzeit)“; Uhrzeit wie <code>07:30</code> oder mit Datum <code>24.12. 18:00</code>.</li>
-              <li><strong>Eigene Töne:</strong> schönere eingebaute Töne für Mikro stumm/an und einen Glocken-Weckton; für jeden lässt sich unter ⚙ eine eigene Datei wählen (WAV, MP3, …), mit Probe und Lautstärkeregler. Auch das Timer-Widget nutzt den Weckton. „Erledigt“/„Snooze“ beendet einen laufenden Weckton.</li>
-              <li><strong>Höhe passt sich der Liste an:</strong> Erinnerungs-Tab (bei automatischer Höhe) und To-do-Widget wachsen und schrumpfen weich mit der Anzahl der Einträge.</li>
-            </ul>
-            <h4>Nur Standard</h4>
-            <ul><li>Spotify-Tab: <strong>Lautstärke nur von Spotify</strong> (Regler, Prozent, Stummknopf).</li></ul>
-            <p class="cl-note">Nur Experimentell: keine eigenen Änderungen (alles oben gilt auch hier).</p>
-          </div>
-        </details>
-
-        <details>
-          <summary><span class="ver">0.4.6</span><span class="date">30.11.2026</span></summary>
-          <div class="cl-body">
-            <h4>Nur Experimentell</h4>
-            <ul>
-              <li>Neu: <strong>rote Warnung im Lüfter-Tab</strong> beim ersten Öffnen: Alles, was dort eingestellt wird, liegt in der Hand des Nutzers; das Project-Orbit-Team ist für keine Schäden verantwortlich. Erst nach dem roten Knopf unten („Ich habe verstanden, dass dieser Tab mein System beschädigen kann …“) erscheint die Steuerung. Die Bestätigung wird gespeichert und nur einmal abgefragt.</li>
-              <li>Setup: Die Warnseite bricht stille Installationen nicht mehr ab; die App warnt dann beim Start.</li>
-            </ul>
-            <p class="cl-note">Nur Standard: keine Änderungen.</p>
-          </div>
-        </details>
-
-        <details>
-          <summary><span class="ver">0.4.5</span><span class="date">30.11.2026</span></summary>
-          <div class="cl-body">
-            <h4>Nur Experimentell (bisher „Beta“)</h4>
-            <ul>
-              <li>Die Beta heißt jetzt <strong>„Experimentell“</strong>: in der App (⚙ ganz unten, Tooltips), im Setup-Titel und im Dateinamen ProjectOrbit-Experimentell-Setup.exe. Bestehende Installationen und Einstellungen laufen unverändert weiter.</li>
-              <li>Neu: <strong>Warnseite im Setup</strong> direkt nach der Begrüßung. Ohne Häkchen „auf eigene Gefahr“ geht es nicht weiter.</li>
-              <li>Neu: <strong>Warnung bei jedem Start</strong> der App. „OK“ startet auf eigene Gefahr, „Abbrechen“ beendet Project Orbit. Inhalt: Funktionen im Test können viel falsch machen (Überhitzung, Abstürze, Datenverlust, Hardwareschäden); das Project-Orbit-Team übernimmt keine Verantwortung und keine Haftung.</li>
-            </ul>
-            <p class="cl-note">Nur Standard: keine Änderungen (keine Warnung, unverändert).</p>
-          </div>
-        </details>
-
-        <details>
-          <summary><span class="ver">0.4.4</span><span class="date">30.11.2026</span></summary>
-          <div class="cl-body">
-            <h4>Nur Standard</h4>
-            <ul>
-              <li>Neu in ⚙: <strong>„Größe der Insel“</strong>, bisher nur in der experimentellen Ausgabe. Jeder Wert hat einen eigenen Schalter und Regler: zugeklappt Breite automatisch nach Länge des Songtitels oder fest 120–520 px; ausgeklappt Breite 420–900 px (Standard 520 px); ausgeklappt Höhe automatisch je Tab oder fest 220–700 px.</li>
-              <li>Die ausgeklappte Größe ändert sich sofort beim Ziehen, das Fenster wächst mit und bleibt mittig.</li>
-            </ul>
-            <h4>Nur Experimentell</h4>
-            <ul>
-              <li>„Größe der Insel“ ist nicht mehr im Test, sondern fester Teil beider Ausgaben (an der Funktion ändert sich nichts).</li>
-              <li>Lüftersteuerung bleibt vorerst nur in der experimentellen Ausgabe und im Test.</li>
-            </ul>
-          </div>
-        </details>
-
-        <details>
-          <summary><span class="ver">0.4.3</span><span class="date">30.11.2026</span></summary>
-          <div class="cl-body">
-            <h4>Nur Experimentell (im Test)</h4>
-            <ul>
-              <li>Neu in ⚙ unter „Größe der Insel“: <strong>Breite und Höhe der ausgeklappten Insel</strong> (420–900 px breit, 220–700 px hoch; Höhe sonst automatisch je Tab). Das Fenster wächst mit.</li>
-              <li>Die zugeklappte Insel passt sich weiter automatisch an die Länge des Songtitels an, auch wenn die ausgeklappte Größe geändert wurde (oder wahlweise feste Breite).</li>
-            </ul>
-            <p class="cl-note">Nur Standard: keine Änderungen.</p>
-          </div>
-        </details>
-
-        <details>
-          <summary><span class="ver">0.4.2</span><span class="date">30.11.2026</span></summary>
-          <div class="cl-body">
-            <h4>Beide Ausgaben</h4>
-            <ul><li>Clipboard: die gewählte Kategorie (Text, Links, Bilder, Dateien) ist jetzt umrandet und hervorgehoben.</li></ul>
-            <h4>Nur Experimentell (im Test)</h4>
-            <ul>
-              <li>Neu: Tab <strong>Lüfter</strong> mit Temperaturen, Drehzahlen und Steuerung pro Lüfter (Auto oder 20–100 %), über einen eigenen Helfer mit Adminrechten und den Treiber PawnIO.</li>
-              <li>Neu in ⚙: <strong>Breite der Insel</strong> im zugeklappten Zustand, automatisch oder fest 120–520 px.</li>
-              <li>Experimentell-Installer enthält den Lüfter-Helfer (ca. 7,6 MB statt 6 MB).</li>
-            </ul>
-            <p class="cl-note">Nur Standard: keine eigenen Änderungen.</p>
-          </div>
-        </details>
-
-        <details>
-          <summary><span class="ver">0.4.1</span><span class="date">30.11.2026</span></summary>
-          <div class="cl-body">
-            <h4>Beide Ausgaben</h4>
-            <ul>
-              <li>Neu: <strong>Klick-Ton</strong> beim Drücken von Knöpfen, Schaltern, Auswahl-Chips, Tabs und Listeneinträgen (Insel, Widgets, Web-Fenster). Der Ton wird im Programm erzeugt, keine Sounddatei.</li>
-              <li>Neu in ⚙: Klick-Ton an/aus und Lautstärke (5–100 %, Standard 40 %); beim Loslassen des Reglers klingt eine Probe.</li>
-              <li>Die Audioausgabe schließt sich 3 s nach dem letzten Klick wieder, damit Windows weiter in den Energiesparmodus wechseln kann.</li>
-            </ul>
-            <p class="cl-note">Nur Standard / nur Experimentell: keine eigenen Änderungen.</p>
-          </div>
-        </details>
-
-        <details>
-          <summary><span class="ver">0.4.0</span><span class="date">30.11.2026</span></summary>
-          <div class="cl-body">
-            <h4>Beide Ausgaben</h4>
-            <ul>
-              <li>Neu: Design <strong>„Eigene“</strong> mit Farbwähler (Feld für Sättigung/Helligkeit, Farbton-Leiste, Hex-Eingabe, Vorschau). Die Insel färbt sich beim Ziehen sofort um, unten automatisch etwas dunkler; Widgets übernehmen die Farbe.</li>
-              <li>Neu: <strong>Schneeflocken</strong>, solange die Insel aufgeklappt ist. In ⚙ an/aus und Dichte (5–100 %). Läuft mit ~30 Bildern pro Sekunde und nur im aufgeklappten Zustand.</li>
-              <li>Neu: Form <strong>„Bündig an der Bildschirmkante“</strong>: Die Insel sitzt ohne Abstand oben am Hauptbildschirm, oben gerade und ohne Rand, nur unten abgerundet. „Schwebend“ bleibt wählbar.</li>
-              <li><strong>Zwei getrennte Installer</strong> statt einem mit Auswahl.</li>
-              <li>Installer <strong>ca. 6 MB statt 55 MB</strong>: Die .NET-Laufzeit ist nicht mehr eingebaut. Fehlt sie, lädt das Setup die .NET Desktop Runtime 10 einmalig von Microsoft nach (ca. 60 MB). Programmordner ca. 31 MB statt ca. 200 MB; Reste der alten, großen Installation werden beim Update entfernt.</li>
-              <li>Kleinerer Build: keine Debug-Symbole, keine Paket-Dokumentation, nur deutsche und englische Sprachdateien.</li>
-              <li>Behoben: Schneeflocken erschienen anfangs nur im oberen Drittel der Insel.</li>
-            </ul>
-            <h4>Nur Standard</h4>
-            <ul><li>Setup ohne Spotify-Seiten: keine Einrichtung nötig.</li></ul>
-            <h4>Nur Experimentell</h4>
-            <ul><li>Setup zeigt weiterhin die Schritt-für-Schritt-Anleitung für den Spotify-Zugang und die Eingabe der Client ID.</li></ul>
-          </div>
-        </details>
-
-        <details>
-          <summary><span class="ver">0.3.0</span><span class="date">29.11.2026</span></summary>
-          <div class="cl-body">
-            <h4>Beide Ausgaben</h4>
-            <ul>
-              <li>Neu: <strong>zwei Ausgaben</strong> einer App. Das Setup fragt, welche installiert wird, und merkt sich die Wahl für das nächste Update. Die Ausgabe steht in <code>edition.txt</code> im Programmordner.</li>
-              <li>Neu in ⚙: Anzeige von Version und Ausgabe ganz unten.</li>
-              <li>Programm-, Daten- und Aufnahmeordner haben neue Namen; Einstellungen, Spotify-Anmeldung, Aufnahmen und Autostart werden beim ersten Start übernommen.</li>
-            </ul>
-            <h4>Nur Standard</h4>
-            <ul>
-              <li>Neuer <strong>Spotify-Tab ohne Anmeldung</strong>: steuert die Spotify-Desktop-App über die Windows-Mediensteuerung. Titel, Interpret, Cover, Play/Pause, Vor/Zurück, Spulen per Klick in die Leiste, Zufall, „Spotify öffnen“. Kein Developer-Portal, kein Premium, für jeden nutzbar.</li>
-              <li>Steuert gezielt Spotify, auch wenn gleichzeitig etwas anderes (z. B. SoundCloud) läuft.</li>
-            </ul>
-            <h4>Nur Experimentell</h4>
-            <ul>
-              <li>Spotify-Tab wie bisher mit Playlists, Suche und Warteschlange (Web-API, eigene Client ID, Premium nötig).</li>
-              <li>Setup mit Schritt-für-Schritt-Anleitung (10 Schritte) zum Anlegen der Spotify-App, Knopf zum Spotify-Dashboard und Seite für die Client ID.</li>
-            </ul>
-          </div>
-        </details>
       </div>
     </section>
 
@@ -876,7 +662,7 @@
         <p class="small">Version 0.9.4 · 8,5 MB · Windows 10 (2004+) &amp; 11 · x64 · ohne Adminrechte · <a href="#changelog">Was ist neu?</a></p>
         <p class="small">Fehlt auf deinem PC die .NET Desktop Runtime 10, lädt das Setup sie einmalig von Microsoft nach (ca. 60 MB, fragt dann nach Adminrechten).</p>
         <p class="small">Das Setup ist nicht digital signiert. Windows SmartScreen kann deshalb warnen: „Weitere Informationen“ und dann „Trotzdem ausführen“ wählen.</p>
-        <p class="small hash">SHA-256: <code>F06DAFEDF3C25BEA419A79FAC1DA520FBD9AEE0002419A8074790364C6CFDAF5</code></p>
+        <p class="small hash">SHA-256: <code>E99D33975A1257E5A8B947B45295BF0C1D18783F13EA57EFE9EE7B2D62323042</code></p>
 
         <details class="dl-details">
           <summary>Installation, Deinstallation und Sicherheit</summary>
@@ -941,7 +727,7 @@
           <a class="btn exp-download is-locked" id="exp-download" aria-disabled="true" role="button" tabindex="-1">Erst beide Punkte bestätigen</a>
         </div>
         <p class="small exp-meta">ProjectOrbit-Experimentell-Setup.exe · Version 0.9.4 · 10,1 MB · ersetzt eine installierte Standard-Ausgabe, deine Einstellungen bleiben erhalten.</p>
-        <p class="small hash exp-meta">SHA-256: <code>4ADBF898C584115FF1CDDC103F88AE5EFE4D2AB14DE15C2EAE3662302608BED3</code></p>
+        <p class="small hash exp-meta">SHA-256: <code>A9D96A26D3EE8A1F3EB1F2948A5721D1160D4EAA1952E8295474C738EDA4F109</code></p>
       </form>
     </dialog>
   </main>

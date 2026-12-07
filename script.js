@@ -352,7 +352,7 @@
     e.stopPropagation();
     const rec = recBtn.getAttribute("aria-pressed") !== "true";
     recBtn.setAttribute("aria-pressed", String(rec));
-    recBtn.innerHTML = `<span class="rec-dot"></span> ${rec ? "Aufnahme stoppen" : "Aufnahme starten"}`;
+    recBtn.innerHTML = `<span class="rec-dot"></span> ${rec ? "Video stoppen" : "Video starten"}`;
   });
 
   /* ==========================================================
