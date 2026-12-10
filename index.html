@@ -44,7 +44,7 @@
   <main id="top">
     <!-- HERO -->
     <section class="hero">
-      <p class="eyebrow reveal"><span class="dot" aria-hidden="true"></span> Für Windows 10 &amp; 11 · Version 0.9.4</p>
+      <p class="eyebrow reveal"><span class="dot" aria-hidden="true"></span> Für Windows 10 &amp; 11 · Version 0.9.5</p>
       <h1 class="reveal">
         Deine obere Kante.<br>
         <em>Jetzt kann sie alles.</em>
@@ -125,7 +125,7 @@
                 <li>📄 Vertrag.pdf</li>
                 <li>🖼 Screenshot.png</li>
               </ul>
-              <p class="p-hint">Herausziehen kopiert, nie verschoben. Oder ans Handy per QR-Code.</p>
+              <p class="p-hint">Herausziehen kopiert, nie verschoben. Per QR-Code ans Handy schicken oder vom Handy empfangen.</p>
             </div>
 
             <div class="panel" data-panel="system" role="tabpanel">
@@ -182,7 +182,7 @@
         <article class="card reveal">
           <div class="card-icon" aria-hidden="true">📦</div>
           <h3>Ablage</h3>
-          <p>Dateien auf die Insel ziehen und parken. Wieder herausziehen, in einen Ordner kopieren oder per QR-Code ans Handy schicken, 10 Minuten lang im selben WLAN.</p>
+          <p>Dateien auf die Insel ziehen und parken. Wieder herausziehen, in einen Ordner kopieren oder per QR-Code ans Handy schicken und vom Handy empfangen, 10 Minuten lang im selben WLAN.</p>
         </article>
         <article class="card reveal">
           <div class="card-icon" aria-hidden="true">🖥</div>
@@ -361,7 +361,7 @@
           <p>Deine Einstellungen, Aufnahmen und der Clipboard-Verlauf liegen lokal auf deinem PC, in <code>%LOCALAPPDATA%\Project Orbit</code> und deinen Ordnern für Musik, Bilder und Videos. Uns erreichen diese Daten nicht. Einige Funktionen verbinden sich aber mit Diensten Dritter: Songtexte, Wetter und Luftqualität, Krypto- und Aktienkurse, eigene Web-Widgets, der Zeitabgleich mit der PTB, der YouTube-Download, das optionale Laden von ffmpeg, die Update-Prüfung und das Diktat über die Spracherkennung von Windows. Was dabei übertragen wird, steht in der <a href="datenschutz.html#app">Datenschutzerklärung</a>.</p>
         </div>
         <ul class="checks">
-          <li>Keine Telemetrie, keine Absturzberichte, keine Werbung (geprüft im Quellcode von 0.9.4)</li>
+          <li>Keine Telemetrie, keine Absturzberichte, keine Werbung (geprüft im Quellcode von 0.9.5)</li>
           <li>Passwortmanager-Inhalte landen nicht im Clipboard-Verlauf; angepinnte Einträge werden unverschlüsselt gespeichert</li>
           <li>Songtexte kommen nur, wenn du sie einschaltest (von lrclib.net)</li>
         </ul>
@@ -540,7 +540,29 @@
 
       <div class="changelog reveal">
         <details open>
-          <summary><span class="ver">0.9.4</span><span class="date">06.12.2026</span><span class="tag-new">Aktuell</span></summary>
+          <summary><span class="ver">0.9.5</span><span class="date">10.12.2026</span><span class="tag-new">Aktuell</span></summary>
+          <div class="cl-body">
+            <h4>Neu</h4>
+            <ul>
+              <li><strong>Vom Handy empfangen</strong> (Ablage-Tab): QR-Code scannen, Dateien auf der Seite in die Box ziehen oder antippen und hochladen. Sie landen in <code>Downloads\Project Orbit</code>. Nur im eigenen WLAN, mit Einmal-Code, höchstens 10 Minuten, bis 2 GB pro Datei. Beim ersten Mal fragt die Windows-Firewall nach.</li>
+            </ul>
+            <h4 class="fix">Behoben</h4>
+            <ul>
+              <li><strong>Windows-Taste nach einem Vollbild-Spiel:</strong> Es öffnet sich zuverlässig das Orbit-Startmenü statt des Windows-Startmenüs.</li>
+              <li><strong>Startmenü und Alt+Tab</strong> funktionieren direkt nach dem Start, nicht erst nach Aus- und Einschalten.</li>
+              <li><strong>Orbit-Taskleiste nach einem Vollbild-Spiel</strong> wieder nutzbar; sie bleibt zuverlässig im Vordergrund. Bleibt ein Spiel nach dem Klick auf eine App davor, wird es minimiert.</li>
+              <li><strong>Startmenü auf dem richtigen Monitor:</strong> auf dem, dessen Taskleiste man anklickt, bei der Windows-Taste dort, wo der Mauszeiger ist.</li>
+              <li><strong>Startmenü-Suche:</strong> Treffer am Wortanfang zuerst, Suche über Anfangsbuchstaben (z. B. „vsc“), Auswahl mit den Pfeiltasten, <kbd>Enter</kbd> startet.</li>
+              <li><strong>Eingabefelder:</strong> Der Text-Cursor steht ganz vorne, ohne doppelten Rahmen.</li>
+              <li><strong>Energie-Menü:</strong> keine Rückfrage „Wirklich?“ mehr; Neu starten und Herunterfahren wirken sofort.</li>
+              <li><strong>Startmenü im Design der Taskleiste:</strong> Farben, Glas/Acryl, Deckkraft, Akzent, Rand und Ecken, auch live bei Änderungen.</li>
+            </ul>
+            <p class="cl-note">Gilt für Standard und Experimentell.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary><span class="ver">0.9.4</span><span class="date">06.12.2026</span></summary>
           <div class="cl-body">
             <h4>Beide Ausgaben</h4>
             <ul>
@@ -588,8 +610,8 @@
               <li>Neu: <strong>Insel ausschalten, nur Taskleiste nutzen</strong> (⚙ → Verhalten); <kbd>Strg</kbd> + <kbd>Alt</kbd> + <kbd>O</kbd> (änderbar) blendet die Insel jederzeit aus und wieder ein.</li>
               <li>Neu: <strong>Eigene Widgets mit Web-Quellen</strong> und mehr PC-Werten (RAM in GB, Festplatte, Netzwerk-Tempo, IP, Prozesse …).</li>
               <li>Geändert: <strong>Musik-Effekte</strong> (Leuchten, Pegel-Balken, Sinus im Takt) reagieren nur noch auf die Musik-App, nicht mehr auf alle Töne des Systems.</li>
-              <li>Behoben: <strong>Eigene Tastenkürzel</strong> funktionierten erst nach dem Ändern in den Einstellungen.</li>
-              <li>Behoben: <strong>„Widgets beim Start wieder öffnen“</strong> blieb manchmal aus, solange Animationen liefen.</li>
+              <li class="fix">Behoben: <strong>Eigene Tastenkürzel</strong> funktionierten erst nach dem Ändern in den Einstellungen.</li>
+              <li class="fix">Behoben: <strong>„Widgets beim Start wieder öffnen“</strong> blieb manchmal aus, solange Animationen liefen.</li>
             </ul>
             <p class="cl-note">Nur Standard / nur Experimentell: keine eigenen Änderungen.</p>
           </div>
@@ -601,33 +623,6 @@
             <h4>Beide Ausgaben</h4>
             <ul>
               <li>Neu: <strong>Orbit-Taskleiste auf allen Monitoren gleichzeitig.</strong> Je Bildschirm eine Leiste im Stil der Insel; die Windows-Taskleisten der Nebenmonitore werden mit ausgeblendet. Schalter unter ⚙ → Taskleiste: „Auf allen Bildschirmen“ und „Je Bildschirm nur die Fenster, die dort liegen“. An- und Abstecken von Monitoren oder eine neue Skalierung passt die Leisten sofort an.</li>
-            </ul>
-            <p class="cl-note">Nur Standard / nur Experimentell: keine eigenen Änderungen.</p>
-          </div>
-        </details>
-
-        <details>
-          <summary><span class="ver">0.9.0</span><span class="date">02.12.2026</span></summary>
-          <div class="cl-body">
-            <h4>Beide Ausgaben</h4>
-            <p>Alle bisher nur intern getesteten Funktionen sind jetzt freigegeben:</p>
-            <ul>
-              <li>Neu: <strong>Orbit-Taskleiste</strong> im Stil der Insel, ersetzt auf Wunsch die Windows-Taskleiste. Mini-Player, Wetter, angeheftete Apps und Ordner, offene Fenster, CPU/RAM/Akku, nächste Erinnerung, Netzwerk, Lautstärke, Uhr; Form, Länge, Höhe, Icons, Ecken, Deckkraft und Farben einzeln einstellbar.</li>
-              <li>Neu: <strong>Reactive Orbit:</strong> Leuchten im Takt, Pegel-Balken, Meldungen zu Titel, Wiedergabe, Akku, Audiogeräten, Downloads und CPU-Last, mit eigenen Farben und Tönen.</li>
-              <li>Neu: <strong>Einstellungs-Suche</strong> (Strg+F) und <strong>Seite zurücksetzen</strong> auf jeder Seite.</li>
-              <li>Neu: <strong>Kategorie „Animationen“</strong> mit allen Bewegungen an einem Ort; Bewegungs-Presets mit Vorschau, Tab-Übergänge, Meldungs-Animationen.</li>
-              <li>Neu: <strong>Sinus im Takt:</strong> Die Song-Leiste „Sinus“ reagiert live auf die Musik (Bass, Kick, 808).</li>
-              <li>Neu: Eckenradius, Schatten, dynamischer Hintergrund, Kompakt-Modus, Ausblenden bei Vollbild.</li>
-              <li>Neu: <strong>Profile</strong> (auch automatisch je Programm), <strong>eigene Tastenkürzel</strong>, <strong>Icon- und Sound-Pakete</strong>, <strong>Widget-Skins</strong>, Widgets beim Start wieder öffnen, <strong>Community-Widgets</strong>.</li>
-              <li>Behoben: Beim Aufklappen (auch „Elastisch“) blieb ein feiner heller Rand um die Insel stehen.</li>
-              <li><strong>Schneller:</strong> Im Leerlauf braucht die Insel etwa ein Drittel der Rechenzeit von vorher (gemessen ca. 21–30 % → ca. 6–9 % eines CPU-Kerns).
-                <ul>
-                  <li>Alle Animationen laufen im gemeinsamen Bild-Takt: weniger Neuzeichnen und flüssiger beim Aufklappen.</li>
-                  <li>Liquid Glass / Live-Blur pausiert während der Animation und rechnet nur, wenn sich hinter der Insel etwas ändert.</li>
-                  <li>Die SoundCloud-Erkennung durchsucht nicht mehr alle 3 Sekunden alle Browser-Tabs.</li>
-                  <li>Das Cover wird nur noch bei einem echten Bildwechsel neu verarbeitet, Leuchten und Pegel zeichnen nur bei sichtbaren Änderungen.</li>
-                </ul>
-              </li>
             </ul>
             <p class="cl-note">Nur Standard / nur Experimentell: keine eigenen Änderungen.</p>
           </div>
@@ -659,15 +654,15 @@
           <span class="dl-count" id="dl-count" hidden></span>
         </div>
         <p class="small rating-note" id="rating-note" hidden>Bewerten kann, wer Project Orbit über diese Seite heruntergeladen hat. Pro Internetanschluss zählt eine Stimme; eine neue Abgabe ersetzt sie. Ob jemand die App danach tatsächlich nutzt, prüfen wir nicht. <a href="datenschutz.html#bewertung">Datenschutz</a></p>
-        <p class="small">Version 0.9.4 · 8,5 MB · Windows 10 (2004+) &amp; 11 · x64 · ohne Adminrechte · <a href="#changelog">Was ist neu?</a></p>
+        <p class="small">Version 0.9.5 · 8,5 MB · Windows 10 (2004+) &amp; 11 · x64 · ohne Adminrechte · <a href="#changelog">Was ist neu?</a></p>
         <p class="small">Fehlt auf deinem PC die .NET Desktop Runtime 10, lädt das Setup sie einmalig von Microsoft nach (ca. 60 MB, fragt dann nach Adminrechten).</p>
         <p class="small">Das Setup ist nicht digital signiert. Windows SmartScreen kann deshalb warnen: „Weitere Informationen“ und dann „Trotzdem ausführen“ wählen.</p>
-        <p class="small hash">SHA-256: <code>E99D33975A1257E5A8B947B45295BF0C1D18783F13EA57EFE9EE7B2D62323042</code></p>
+        <p class="small hash">SHA-256: <code>E2B3B5F2E3780A1785BA7DA044837E9A358C90B11BFCB50673AEA4DC1CC5BE88</code></p>
 
         <details class="dl-details">
           <summary>Installation, Deinstallation und Sicherheit</summary>
           <dl>
-            <dt>Version</dt><dd>0.9.4 (Standard und Experimentell)</dd>
+            <dt>Version</dt><dd>0.9.5 (Standard und Experimentell)</dd>
             <dt>System</dt><dd>Windows 10 ab Version 2004 oder Windows 11, 64-Bit (x64)</dd>
             <dt>Voraussetzung</dt><dd>.NET Desktop Runtime 10. Fehlt sie, lädt das Setup sie von Microsoft herunter und installiert sie; dafür fragt Windows nach Adminrechten.</dd>
             <dt>Adminrechte</dt><dd>Project Orbit selbst installiert sich nur für deinen Benutzer, ohne Adminrechte. Nur in der experimentellen Ausgabe startet der Lüfter-Helfer mit Adminrechten, und zwar erst, wenn du im Lüfter-Tab auf „Verbinden“ klickst.</dd>
@@ -726,8 +721,8 @@
           <button type="submit" class="btn btn-ghost" value="cancel">Abbrechen</button>
           <a class="btn exp-download is-locked" id="exp-download" aria-disabled="true" role="button" tabindex="-1">Erst beide Punkte bestätigen</a>
         </div>
-        <p class="small exp-meta">ProjectOrbit-Experimentell-Setup.exe · Version 0.9.4 · 10,1 MB · ersetzt eine installierte Standard-Ausgabe, deine Einstellungen bleiben erhalten.</p>
-        <p class="small hash exp-meta">SHA-256: <code>A9D96A26D3EE8A1F3EB1F2948A5721D1160D4EAA1952E8295474C738EDA4F109</code></p>
+        <p class="small exp-meta">ProjectOrbit-Experimentell-Setup.exe · Version 0.9.5 · 10,1 MB · ersetzt eine installierte Standard-Ausgabe, deine Einstellungen bleiben erhalten.</p>
+        <p class="small hash exp-meta">SHA-256: <code>D410BDF97BDD1A1581CE68277C33681AD6D50F549E5AC226E671C3222F9511DD</code></p>
       </form>
     </dialog>
   </main>
@@ -742,7 +737,7 @@
         <li><a href="kontakt.html">Kontakt</a></li>
       </ul>
     </nav>
-    <p><strong>Project Orbit</strong> · Version 0.9.4 · kostenlos</p>
+    <p><strong>Project Orbit</strong> · Version 0.9.5 · kostenlos</p>
     <p class="small marks">Project Orbit ist ein unabhängiges Projekt und steht in keiner Verbindung zu Apple, Spotify, Discord, Google oder Microsoft; es wird von diesen Unternehmen weder unterstützt noch empfohlen. „Dynamic Island“ ist eine Marke von Apple Inc., „Spotify“ eine Marke von Spotify AB, „Discord“ eine Marke von Discord Inc., „YouTube“ eine Marke von Google LLC, „Windows“ eine Marke der Microsoft Corporation.</p>
     <p class="credits"><span>Founder &amp; Dev <strong>6Bitez</strong></span><span>Co-Founder &amp; Dev <strong>TekkMcs</strong></span></p>
   </footer>

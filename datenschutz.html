@@ -109,7 +109,7 @@
 
     <section class="legal-card" aria-labelledby="app">
       <h2 id="app">3. App Project Orbit</h2>
-      <p>Project Orbit läuft auf deinem Windows-PC. Die App hat <strong>kein Benutzerkonto</strong> bei uns. In der Quellcode-Prüfung von Version 0.9.4 haben wir <strong>keine Telemetrie, keine Absturzberichte, keine automatische Update-Prüfung und keine Werbung</strong> gefunden. Daten, die die App lokal speichert, erreichen uns nicht.</p>
+      <p>Project Orbit läuft auf deinem Windows-PC. Die App hat <strong>kein Benutzerkonto</strong> bei uns. In der Quellcode-Prüfung von Version 0.9.5 haben wir <strong>keine Telemetrie, keine Absturzberichte, keine automatische Update-Prüfung und keine Werbung</strong> gefunden. Daten, die die App lokal speichert, erreichen uns nicht.</p>
       <p>Einige Funktionen verbinden sich aber mit Diensten von Dritten. Die folgende Übersicht zeigt, was lokal bleibt und was das Gerät verlässt. App-Daten liegen im Ordner <code>%LOCALAPPDATA%\Project Orbit</code>.</p>
 
       <div class="table-wrap">
@@ -131,7 +131,7 @@
             <tr><td>Eigene Widgets mit Web-Quellen</td><td>Nur wenn du ein eigenes Widget mit Web-Quelle anlegst: Die App ruft die Adressen, die du selbst einträgst, in dem von dir gewählten Abstand ab. Diese Anbieter erhalten deine IP-Adresse und verarbeiten Daten nach ihren eigenen Regeln.</td><td><span class="tag extern">von dir gewählt</span></td></tr>
             <tr><td>Uhr nach Atomzeit</td><td>Beim Start und alle 30 Minuten fragt die App die Uhrzeit per NTP bei der Physikalisch-Technischen Bundesanstalt ab. Dabei wird deine IP-Adresse übertragen. Standardmäßig an; unter ⚙ → Verhalten abschaltbar (dann zeigt die Uhr die PC-Uhr).</td><td><span class="tag extern">PTB, Braunschweig</span><br>ptbtime1–3.ptb.de</td></tr>
             <tr><td>Web-Fenster</td><td>Zeigt Websites, die du selbst öffnest (z. B. YouTube, Twitch), über Microsoft Edge WebView2 an. Diese Websites verarbeiten Daten nach ihren eigenen Regeln; ihre Cookies werden lokal im App-Ordner gespeichert. Zusätzlich gilt für WebView2 laut Microsoft: Es sendet erforderliche Diagnosedaten an Microsoft und optionale Diagnosedaten nur, wenn sie in den Windows-Einstellungen unter „Diagnosedaten“ erlaubt sind. Aufgerufene Adressen werden zum Schutz vor schädlichen Seiten mit Microsoft Defender SmartScreen geprüft.</td><td><span class="tag extern">die geöffnete Website, Microsoft</span></td></tr>
-            <tr><td>Ablage und „Ans Handy“</td><td>Dateien werden nur lokal geparkt. „Ans Handy“ startet für 10 Minuten einen kleinen Server im eigenen WLAN mit zufälliger Adresse und Schlüssel. Die Übertragung ist <strong>unverschlüsselt (HTTP)</strong>; andere Geräte im selben Netz könnten mitlesen.</td><td><span class="tag local">nur lokales Netz</span></td></tr>
+            <tr><td>Ablage, „Ans Handy“ und „Vom Handy empfangen“</td><td>Dateien werden nur lokal geparkt. „Ans Handy“ und „Vom Handy empfangen“ starten für höchstens 10 Minuten einen kleinen Server im eigenen WLAN mit zufälliger Adresse und Einmal-Code; er nimmt nur Verbindungen aus privaten Netzen an. Empfangene Dateien (bis 2 GB je Datei) landen in <code>Downloads\Project Orbit</code>. Die Übertragung ist <strong>unverschlüsselt (HTTP)</strong>; andere Geräte im selben Netz könnten mitlesen.</td><td><span class="tag local">nur lokales Netz</span></td></tr>
             <tr><td>Startmenü und Alt+Tab</td><td>Beim ersten Start aus. Schaltest du sie ein, beobachtet ein Tastatur-Hook auf dem PC die Windows-Taste und Alt+Tab, um das Startmenü bzw. die Fensteransicht zu öffnen. Tastendrücke werden weder gespeichert noch gesendet.</td><td><span class="tag local">nur lokal</span></td></tr>
             <tr><td>System, Akku, WLAN, Bluetooth, Helligkeit</td><td>Liest und schaltet Einstellungen auf dem PC.</td><td><span class="tag local">nur lokal</span></td></tr>
             <tr><td>Lüftersteuerung (Experimentell)</td><td>Ein Helfer mit Adminrechten liest Temperaturen und Drehzahlen über LibreHardwareMonitor und den Treiber PawnIO, den du selbst installierst. Werte werden nicht gespeichert.</td><td><span class="tag local">nur lokal</span></td></tr>
@@ -185,7 +185,7 @@
         <dt>Zuständige Aufsichtsbehörde</dt><dd><mark class="ph">[Eintragen: Landesdatenschutzbehörde im Bundesland des Verantwortlichen]</mark></dd>
       </dl>
       <p>Eine automatisierte Entscheidungsfindung oder Profilbildung findet nicht statt.</p>
-      <p class="small">Stand: <mark class="ph">[Datum eintragen]</mark> · bezieht sich auf die Website und Project Orbit 0.9.4</p>
+      <p class="small">Stand: <mark class="ph">[Datum eintragen]</mark> · bezieht sich auf die Website und Project Orbit 0.9.5</p>
     </section>
   </main>
 
@@ -199,7 +199,7 @@
         <li><a href="kontakt.html">Kontakt</a></li>
       </ul>
     </nav>
-    <p><strong>Project Orbit</strong> · Version 0.9.4 · kostenlos</p>
+    <p><strong>Project Orbit</strong> · Version 0.9.5 · kostenlos</p>
     <p class="small marks">Project Orbit ist ein unabhängiges Projekt und steht in keiner Verbindung zu Apple, Spotify, Discord, Google oder Microsoft; es wird von diesen Unternehmen weder unterstützt noch empfohlen. „Dynamic Island“ ist eine Marke von Apple Inc., „Spotify“ eine Marke von Spotify AB, „Discord“ eine Marke von Discord Inc., „YouTube“ eine Marke von Google LLC, „Windows“ eine Marke der Microsoft Corporation.</p>
     <p class="credits"><span>Founder &amp; Dev <strong>6Bitez</strong></span><span>Co-Founder &amp; Dev <strong>TekkMcs</strong></span></p>
   </footer>

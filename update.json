@@ -1,7 +1,7 @@
 {
-  "version": "0.9.4",
+  "version": "0.9.5",
   "major": false,
   "security": false,
-  "notes": "Neues Einstellungsfenster, Startmenü und Alt+Tab, Glas- und Acryl-Designs, neue Widgets, Diktat.",
+  "notes": "Neu: Dateien vom Handy empfangen. Behoben: Windows-Taste und Taskleiste nach Vollbild-Spielen, Startmenü-Suche und -Design, Energie-Menü.",
   "url": "https://projectorbit-dev.github.io/ProjectOrbit-Site/#download"
 }
