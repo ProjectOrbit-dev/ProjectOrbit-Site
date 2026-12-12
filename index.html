@@ -281,9 +281,9 @@
           <p class="kicker">Startmenü &amp; Alt+Tab <span class="tag-new">Neu</span></p>
           <h3 class="h3-big">Windows-Taste und Alt+Tab, <em>im Orbit-Look.</em></h3>
           <ul class="pills">
-            <li>Startmenü mit Suche</li><li>Oft genutzte Apps</li><li>Zuletzt verwendet</li><li>Cover-Flow</li><li>Live-Ansicht</li>
+            <li>Startmenü mit Suche</li><li>Befehlssuche</li><li>Oft genutzte Apps</li><li>Zuletzt verwendet</li><li>Cover-Flow</li><li>Live-Ansicht</li>
           </ul>
-          <p>Auf Wunsch öffnet die Windows-Taste ein Startmenü mit der Insel-Animation „Pyramide“, und Alt+Tab zeigt deine Fenster als Cover-Flow oder flache Live-Ansicht. Beides ist beim ersten Start aus und einzeln einschaltbar.</p>
+          <p>Auf Wunsch öffnet die Windows-Taste ein Startmenü mit der Insel-Animation „Pyramide“, und Alt+Tab zeigt deine Fenster als Cover-Flow oder flache Live-Ansicht. Beides ist beim ersten Start aus und einzeln einschaltbar. Die Suche findet Apps auch mit Tippfehlern, mit Befehlen wie <code>datei:</code>, <code>ordner:</code> oder <code>pdf:</code> auch deine Dateien, nur lokal.</p>
         </article>
         <article class="card tall reveal">
           <p class="kicker">Diktat <span class="tag-new">Neu</span></p>
@@ -532,7 +532,7 @@
           <h2>Noch Fragen? <em>Komm auf unseren Discord.</em></h2>
           <p>Hilfe beim Einrichten, Ideen für neue Funktionen, Fehler melden oder einfach mitreden: Im Project-Orbit-Discord bekommst du Antworten und erfährst als Erstes von neuen Versionen.</p>
         </div>
-        <a class="btn btn-discord" href="https://discord.gg/HFZYUVVVRP" target="_blank" rel="noopener">Discord beitreten</a>
+        <a class="btn btn-discord" href="https://discord.gg/bFYyVTP3zv" target="_blank" rel="noopener">Discord beitreten</a>
       </div>
     </section>
 
@@ -550,12 +550,15 @@
           <div class="cl-body">
             <h4>Neu</h4>
             <ul>
+              <li><strong>Befehlssuche im Startmenü:</strong> Ohne Befehl findet die Suche nur installierte Apps, auch mit Tippfehlern (z. B. „discrod“ → Discord) und Kürzeln wie „cmd“. Eigene Apps stehen vor Windows-Apps; Systemtools und Verknüpfungen auf Handbücher, Webseiten oder Ordner erscheinen nicht. Befehle zeigen nur, was du suchst: <code>datei:</code>, <code>ordner:</code>, <code>orbit:</code> (Orbit-Funktionen wie Umrechner oder Insel-Tabs), <code>einstellung:</code> (springt in die passende Einstellung) und jede Dateiendung wie <code>pdf:rechnung</code> oder <code>mp4:song1</code>. Befehle lassen sich kombinieren (<code>datei:rechnung pdf:</code>), <kbd>Tab</kbd> vervollständigt, <kbd>Esc</kbd> leert erst die Suche. Durchsucht werden nur Dateinamen in Desktop, Dokumente, Downloads, Bilder, Musik, Videos und selbst gewählten Ordnern, nie ganze Laufwerke, alles lokal. Übersicht unter Einstellungen → Bedienungshilfen.</li>
+              <li><strong>Neues App-Symbol</strong> für Project Orbit und den Installer.</li>
               <li><strong>Orbit Horizon als eigenständige App:</strong> der Wallpaper-Client ohne die Insel, mit eigenem Fenster, Tray-Symbol und Autostart. Eigenes Setup, <a href="#horizon">Download hier auf der Seite</a>.</li>
               <li><strong>Orbit Horizon: Qualität „Ultra“ und 120 Bilder/s.</strong> Ultra rechnet in voller Auflösung mit Kantenglättung (Planeten, Ringe, Felsen, Wracks) und glättet Farbverläufe: keine Farbstufen, Linien oder Kacheln mehr im dunklen Hintergrund. Braucht mehr Prozessorleistung als „Hoch“.</li>
               <li><strong>Vom Handy empfangen</strong> (Ablage-Tab): QR-Code scannen, Dateien auf der Seite in die Box ziehen oder antippen und hochladen. Sie landen in <code>Downloads\Project Orbit</code>. Nur im eigenen WLAN, mit Einmal-Code, höchstens 10 Minuten, bis 2 GB pro Datei. Beim ersten Mal fragt die Windows-Firewall nach.</li>
             </ul>
             <h4 class="fix">Behoben</h4>
             <ul>
+              <li><strong>„Hier ablegen“-Box:</strong> Sie blieb auf der Insel stehen, wenn man eine Datei über die Insel und dann in ein anderes Fenster zog. Jetzt verschwindet sie, sobald nicht mehr über der Insel gezogen wird.</li>
               <li><strong>Windows-Taste im Vollbild:</strong> Sie öffnet jetzt immer das Orbit-Startmenü, auch in Vollbild-Spielen; das Spiel wird dafür minimiert. Vorher ging dort das Windows-Startmenü auf, das bei ausgeblendeter Taskleiste nicht funktionierte.</li>
               <li><strong>Startmenü und Alt+Tab</strong> funktionieren direkt nach dem Start, nicht erst nach Aus- und Einschalten.</li>
               <li><strong>Orbit-Taskleiste nach einem Vollbild-Spiel</strong> wieder nutzbar; sie bleibt zuverlässig im Vordergrund. Bleibt ein Spiel nach dem Klick auf eine App davor, wird es minimiert.</li>
@@ -579,7 +582,7 @@
               <li><strong>Alt+Tab Cover-Flow</strong> ruckelt mit Software-Zeichnung nicht mehr: eigener Renderer statt Windows-3D (etwa 5 statt 29 ms pro Bild).</li>
               <li>Sparsamere Speicherverwaltung, begrenzte Icon-Zwischenspeicher und ein lokales Protokoll, das festhält, warum Orbit sich beendet (zur Fehlersuche).</li>
             </ul>
-            <p class="cl-note">Gilt für Standard und Experimentell. Aktualisiert am 12.12.2026 (zweimal).</p>
+            <p class="cl-note">Gilt für Standard und Experimentell. Aktualisiert am 12.12.2026 (dreimal).</p>
           </div>
         </details>
 
@@ -677,11 +680,11 @@
           <span class="dl-count" id="dl-count" hidden></span>
         </div>
         <p class="small rating-note" id="rating-note" hidden>Bewerten kann, wer Project Orbit über diese Seite heruntergeladen hat. Pro Internetanschluss zählt eine Stimme; eine neue Abgabe ersetzt sie. Ob jemand die App danach tatsächlich nutzt, prüfen wir nicht. <a href="datenschutz.html#bewertung">Datenschutz</a></p>
-        <p class="small">Version 0.9.5 · 8,5 MB · Windows 10 (2004+) &amp; 11 · x64 · ohne Adminrechte · <a href="#changelog">Was ist neu?</a></p>
+        <p class="small">Version 0.9.5 · 8,7 MB · Windows 10 (2004+) &amp; 11 · x64 · ohne Adminrechte · <a href="#changelog">Was ist neu?</a></p>
         <p class="small">Orbit Horizon ist unser Wallpaper-Client als eigene App (3,9 MB); in Project Orbit steckt er schon drin. <a href="#horizon">Mehr zu Horizon</a></p>
         <p class="small">Fehlt auf deinem PC die .NET Desktop Runtime 10, lädt das Setup sie einmalig von Microsoft nach (ca. 60 MB, fragt dann nach Adminrechten).</p>
         <p class="small">Das Setup ist nicht digital signiert. Windows SmartScreen kann deshalb warnen: „Weitere Informationen“ und dann „Trotzdem ausführen“ wählen.</p>
-        <p class="small hash">SHA-256: <code>8E7AF4AC9C700EC9B19A55C17932313D69C428DA01683C4C5B9B6DBF6601B385</code></p>
+        <p class="small hash">SHA-256: <code>7816C740AF2B349B7F4468E406DCE4A5FB90768D63C1E1BA823EF99DF7E1C336</code></p>
 
         <details class="dl-details">
           <summary>Installation, Deinstallation und Sicherheit</summary>
@@ -745,8 +748,8 @@
           <button type="submit" class="btn btn-ghost" value="cancel">Abbrechen</button>
           <a class="btn exp-download is-locked" id="exp-download" aria-disabled="true" role="button" tabindex="-1">Erst beide Punkte bestätigen</a>
         </div>
-        <p class="small exp-meta">ProjectOrbit-Experimentell-Setup.exe · Version 0.9.5 · 10,1 MB · ersetzt eine installierte Standard-Ausgabe, deine Einstellungen bleiben erhalten.</p>
-        <p class="small hash exp-meta">SHA-256: <code>710026DC5BB52133035D8A1A4DE89965BE933DCE7130A63CCF66B9F7C75782F9</code></p>
+        <p class="small exp-meta">ProjectOrbit-Experimentell-Setup.exe · Version 0.9.5 · 10,3 MB · ersetzt eine installierte Standard-Ausgabe, deine Einstellungen bleiben erhalten.</p>
+        <p class="small hash exp-meta">SHA-256: <code>D6CE40C3BB2C3C8AB5D507FDEF46DB5450BC581E0ADF5D8A32A07528FD0D9F52</code></p>
       </form>
     </dialog>
   </main>
