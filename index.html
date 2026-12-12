@@ -33,6 +33,7 @@
       <ul class="nav-links" id="nav-links">
         <li><a href="#funktionen">Funktionen</a></li>
         <li><a href="#ausgaben">Ausgaben</a></li>
+        <li><a href="#horizon">Horizon</a></li>
         <li><a href="#privat">Privatsphäre</a></li>
         <li><a href="#faq">FAQ</a></li>
         <li><a href="#community">Discord</a></li>
@@ -294,14 +295,19 @@
     </section>
 
     <!-- ORBIT HORIZON -->
-    <section class="section">
+    <section class="section" id="horizon">
       <article class="card reveal">
-        <p class="kicker">Orbit Horizon <span class="tag-new">Neu</span></p>
-        <h3 class="h3-big">Live-Wallpaper, <em>direkt aus Project Orbit.</em></h3>
+        <p class="kicker">Orbit Horizon <span class="tag-new">Neu: auch als eigene App</span></p>
+        <h3 class="h3-big">Unser eigener Wallpaper-Client, <em>mit oder ohne Insel.</em></h3>
         <ul class="pills">
-          <li>Sonnenglut</li><li>Nordlicht</li><li>Mitternachtsblau</li><li>Marsstaub</li><li>Goldene Finsternis</li><li>Eiskomet</li><li>Neon Puls</li>
+          <li>Sonnenglut</li><li>Nordlicht</li><li>Mitternachtsblau</li><li>Marsstaub</li><li>Goldene Finsternis</li><li>Eiskomet</li><li>Neon Puls</li><li>Eigene Bilder</li><li>Farbverläufe</li>
         </ul>
-        <p>Sieben animierte Weltraum-Wallpaper hinter den Desktop-Symbolen oder eigene Hintergründe aus Bild, Verlauf oder Video, eingestellt auf der Seite „Wallpaper“ in den Einstellungen. Ein Klick wechselt das Bild sofort. Pausiert von selbst bei Vollbild-Apps, verdecktem Desktop und im Akkubetrieb; beim Beenden kommt dein normales Hintergrundbild zurück.</p>
+        <p>Live-Wallpaper hinter den Desktop-Symbolen: sieben fertige, animierte Weltraum-Wallpaper oder deine eigenen Bilder und Farbverläufe. Ein Klick wechselt das Bild sofort. Qualität bis „Ultra“ (volle Auflösung mit Kantenglättung), 15 bis 120 Bilder pro Sekunde, Pause bei Vollbild-Apps, verdecktem Desktop und im Akkubetrieb; beim Beenden kommt dein normales Hintergrundbild zurück.</p>
+        <p>In <strong>Project Orbit</strong> steckt Horizon schon drin, auf der Seite „Wallpaper“ in den Einstellungen, dort auch mit Video-Hintergründen. Als <strong>eigenständige App</strong> läuft es ohne die Insel, mit eigenem Fenster und Tray-Symbol, auf Wunsch mit Windows-Start.</p>
+        <p><a class="btn btn-light" id="dl-horizon" href="https://github.com/ProjectOrbit-dev/ProjectOrbit-Site/releases/latest/download/OrbitHorizon-Setup.exe">⬇ Orbit Horizon herunterladen</a></p>
+        <p class="small">OrbitHorizon-Setup.exe · Version 0.9.5 · 3,9 MB · Windows 10 (2004+) &amp; 11 · x64 · ohne Adminrechte. Fehlt die .NET Desktop Runtime 10, lädt das Setup sie einmalig von Microsoft nach.</p>
+        <p class="small hash">SHA-256: <code>5374FE65934892600B5FD291B142ADA6D289E58C9CFA5986BD929B8D3498148A</code></p>
+        <p class="small">Läuft Project Orbit mit eigenem Horizon, zeichnet nur das Programm, das zuerst gestartet wurde; das andere meldet sich. Die eigenständige App hat keine Video-Hintergründe.</p>
       </article>
     </section>
 
@@ -544,6 +550,8 @@
           <div class="cl-body">
             <h4>Neu</h4>
             <ul>
+              <li><strong>Orbit Horizon als eigenständige App:</strong> der Wallpaper-Client ohne die Insel, mit eigenem Fenster, Tray-Symbol und Autostart. Eigenes Setup, <a href="#horizon">Download hier auf der Seite</a>.</li>
+              <li><strong>Orbit Horizon: Qualität „Ultra“ und 120 Bilder/s.</strong> Ultra rechnet in voller Auflösung mit Kantenglättung (Planeten, Ringe, Felsen, Wracks) und glättet Farbverläufe: keine Farbstufen, Linien oder Kacheln mehr im dunklen Hintergrund. Braucht mehr Prozessorleistung als „Hoch“.</li>
               <li><strong>Vom Handy empfangen</strong> (Ablage-Tab): QR-Code scannen, Dateien auf der Seite in die Box ziehen oder antippen und hochladen. Sie landen in <code>Downloads\Project Orbit</code>. Nur im eigenen WLAN, mit Einmal-Code, höchstens 10 Minuten, bis 2 GB pro Datei. Beim ersten Mal fragt die Windows-Firewall nach.</li>
             </ul>
             <h4 class="fix">Behoben</h4>
@@ -571,7 +579,7 @@
               <li><strong>Alt+Tab Cover-Flow</strong> ruckelt mit Software-Zeichnung nicht mehr: eigener Renderer statt Windows-3D (etwa 5 statt 29 ms pro Bild).</li>
               <li>Sparsamere Speicherverwaltung, begrenzte Icon-Zwischenspeicher und ein lokales Protokoll, das festhält, warum Orbit sich beendet (zur Fehlersuche).</li>
             </ul>
-            <p class="cl-note">Gilt für Standard und Experimentell. Aktualisiert am 12.12.2026.</p>
+            <p class="cl-note">Gilt für Standard und Experimentell. Aktualisiert am 12.12.2026 (zweimal).</p>
           </div>
         </details>
 
@@ -653,6 +661,7 @@
         <p>Die Standard-Ausgabe: alle Funktionen, keine Einrichtung, kein Spotify Premium nötig.</p>
         <div class="hero-actions">
           <a class="btn btn-light" id="dl-standard" href="https://github.com/ProjectOrbit-dev/ProjectOrbit-Site/releases/latest/download/ProjectOrbit-Standard-Setup.exe">⬇ Project Orbit herunterladen</a>
+          <a class="btn btn-ghost" id="dl-horizon-bottom" href="https://github.com/ProjectOrbit-dev/ProjectOrbit-Site/releases/latest/download/OrbitHorizon-Setup.exe">⬇ Orbit Horizon herunterladen</a>
         </div>
         <div class="dl-stats" id="dl-stats">
           <div class="rating" id="rating" data-api="https://orbit-rating.project-orbit.workers.dev" hidden>
@@ -669,9 +678,10 @@
         </div>
         <p class="small rating-note" id="rating-note" hidden>Bewerten kann, wer Project Orbit über diese Seite heruntergeladen hat. Pro Internetanschluss zählt eine Stimme; eine neue Abgabe ersetzt sie. Ob jemand die App danach tatsächlich nutzt, prüfen wir nicht. <a href="datenschutz.html#bewertung">Datenschutz</a></p>
         <p class="small">Version 0.9.5 · 8,5 MB · Windows 10 (2004+) &amp; 11 · x64 · ohne Adminrechte · <a href="#changelog">Was ist neu?</a></p>
+        <p class="small">Orbit Horizon ist unser Wallpaper-Client als eigene App (3,9 MB); in Project Orbit steckt er schon drin. <a href="#horizon">Mehr zu Horizon</a></p>
         <p class="small">Fehlt auf deinem PC die .NET Desktop Runtime 10, lädt das Setup sie einmalig von Microsoft nach (ca. 60 MB, fragt dann nach Adminrechten).</p>
         <p class="small">Das Setup ist nicht digital signiert. Windows SmartScreen kann deshalb warnen: „Weitere Informationen“ und dann „Trotzdem ausführen“ wählen.</p>
-        <p class="small hash">SHA-256: <code>4743C252689D23716C44BE357FA228422A719EA18E2359DECB2D1DCE0CFABE69</code></p>
+        <p class="small hash">SHA-256: <code>8E7AF4AC9C700EC9B19A55C17932313D69C428DA01683C4C5B9B6DBF6601B385</code></p>
 
         <details class="dl-details">
           <summary>Installation, Deinstallation und Sicherheit</summary>
@@ -736,7 +746,7 @@
           <a class="btn exp-download is-locked" id="exp-download" aria-disabled="true" role="button" tabindex="-1">Erst beide Punkte bestätigen</a>
         </div>
         <p class="small exp-meta">ProjectOrbit-Experimentell-Setup.exe · Version 0.9.5 · 10,1 MB · ersetzt eine installierte Standard-Ausgabe, deine Einstellungen bleiben erhalten.</p>
-        <p class="small hash exp-meta">SHA-256: <code>AD892A48DD6784C535C06B3C9700C69F9B6B441CAE8609DF0D9F72DF0EB50867</code></p>
+        <p class="small hash exp-meta">SHA-256: <code>710026DC5BB52133035D8A1A4DE89965BE933DCE7130A63CCF66B9F7C75782F9</code></p>
       </form>
     </dialog>
   </main>

@@ -803,7 +803,7 @@ button.beta-link:hover { background: rgba(255, 176, 77, 0.12); }
     max-height: 0; overflow: hidden;
     transition: max-height 0.4s var(--ease), padding 0.4s var(--ease);
   }
-  .nav-links.is-open { max-height: 260px; padding: 8px 0 4px; }
+  .nav-links.is-open { max-height: 360px; padding: 8px 0 4px; }
   .nav-links a { padding: 12px; font-size: 16px; }
 
   .section { padding: 56px 16px; }
@@ -983,3 +983,7 @@ button.beta-link:hover { background: rgba(255, 176, 77, 0.12); }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 .skip-link { position: absolute; left: 16px; top: -60px; z-index: 50; padding: 10px 16px; border-radius: 999px; background: #fff; color: var(--night); font-weight: 600; text-decoration: none; }
 .skip-link:focus { top: 12px; }
+
+/* Orbit Horizon: eigenständige App */
+#horizon .card p + p { margin-top: 12px; }
+#horizon .card .btn { margin: 6px 0 4px; }

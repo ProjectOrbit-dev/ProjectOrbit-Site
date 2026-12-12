@@ -166,7 +166,7 @@
         .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
         .then((releases) => {
           const n = releases.reduce((sum, rel) => sum + rel.assets
-            .filter((a) => /\.exe$/i.test(a.name))
+            .filter((a) => /^ProjectOrbit-.*\.exe$/i.test(a.name))
             .reduce((s, a) => s + a.download_count, 0), 0);
           try { sessionStorage.setItem("orbit-dl", JSON.stringify({ n, t: Date.now() })); } catch (e) { /* egal */ }
           showDownloads(n);
