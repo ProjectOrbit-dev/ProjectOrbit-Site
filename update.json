@@ -1,7 +1,7 @@
 {
-  "version": "0.9.5",
+  "version": "0.9.6",
   "major": false,
   "security": false,
-  "notes": "Neu: Befehlssuche im Startmenü, Dateien vom Handy empfangen. Behoben: Windows-Taste und Taskleiste nach Vollbild-Spielen, Startmenü-Suche und -Design, Energie-Menü.",
+  "notes": "Neu: überarbeitetes Einstellungsfenster mit Widget-Vorschau, Befehlssuche im Startmenü, Fenstervorschau in der Taskleiste. Behoben: Hänger in der Startmenü-Suche, Taskleiste über Vollbild-Videos, Ablage-Box, Größe der Tab-Icons.",
   "url": "https://projectorbit-dev.github.io/ProjectOrbit-Site/#download"
 }

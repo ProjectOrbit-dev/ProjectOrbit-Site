@@ -45,7 +45,7 @@
   <main id="top">
     <!-- HERO -->
     <section class="hero">
-      <p class="eyebrow reveal"><span class="dot" aria-hidden="true"></span> Für Windows 10 &amp; 11 · Version 0.9.5</p>
+      <p class="eyebrow reveal"><span class="dot" aria-hidden="true"></span> Für Windows 10 &amp; 11 · Version 0.9.6</p>
       <h1 class="reveal">
         Deine obere Kante.<br>
         <em>Jetzt kann sie alles.</em>
@@ -259,9 +259,9 @@
           <p class="kicker">Orbit-Taskleiste</p>
           <h3 class="h3-big">Deine Taskleiste, <em>im Stil der Insel.</em></h3>
           <ul class="pills">
-            <li>Mini-Player</li><li>Wetter</li><li>Angeheftete Apps</li><li>Offene Fenster</li><li>CPU &amp; RAM</li><li>Akku</li><li>Lautstärke</li><li>Uhr</li>
+            <li>Mini-Player</li><li>Wetter</li><li>Angeheftete Apps</li><li>Offene Fenster</li><li>Fenstervorschau</li><li>CPU &amp; RAM</li><li>Akku</li><li>Lautstärke</li><li>Uhr</li>
           </ul>
-          <p>Ersetzt auf Wunsch die Windows-Taskleiste: in den Stilen Notch, Island oder Dock, unten, links oder rechts, auf Wunsch auf jedem Monitor, mit eigener Länge, Höhe, Ecken, Deckkraft und Farben. Jeder Baustein ist einzeln abschaltbar. Beim Beenden kommt die Windows-Taskleiste zurück.</p>
+          <p>Ersetzt auf Wunsch die Windows-Taskleiste: in den Stilen Notch, Island oder Dock, unten, links oder rechts, auf Wunsch auf jedem Monitor, mit eigener Länge, Höhe, Ecken, Deckkraft und Farben. Kurz auf einem App-Symbol verweilen zeigt eine Vorschau der offenen Fenster. Jeder Baustein ist einzeln abschaltbar. Beim Beenden kommt die Windows-Taskleiste zurück.</p>
         </article>
         <article class="card tall reveal">
           <p class="kicker">Reactive Orbit</p>
@@ -367,7 +367,7 @@
           <p>Deine Einstellungen, Aufnahmen und der Clipboard-Verlauf liegen lokal auf deinem PC, in <code>%LOCALAPPDATA%\Project Orbit</code> und deinen Ordnern für Musik, Bilder und Videos. Uns erreichen diese Daten nicht. Einige Funktionen verbinden sich aber mit Diensten Dritter: Songtexte, Wetter und Luftqualität, Krypto- und Aktienkurse, eigene Web-Widgets, der Zeitabgleich mit der PTB, der YouTube-Download, das optionale Laden von ffmpeg, die Update-Prüfung und das Diktat über die Spracherkennung von Windows. Was dabei übertragen wird, steht in der <a href="datenschutz.html#app">Datenschutzerklärung</a>.</p>
         </div>
         <ul class="checks">
-          <li>Keine Telemetrie, keine Absturzberichte, keine Werbung (geprüft im Quellcode von 0.9.5)</li>
+          <li>Keine Telemetrie, keine Absturzberichte, keine Werbung (geprüft im Quellcode von 0.9.6)</li>
           <li>Passwortmanager-Inhalte landen nicht im Clipboard-Verlauf; angepinnte Einträge werden unverschlüsselt gespeichert</li>
           <li>Songtexte kommen nur, wenn du sie einschaltest (von lrclib.net)</li>
         </ul>
@@ -546,19 +546,38 @@
 
       <div class="changelog reveal">
         <details open>
-          <summary><span class="ver">0.9.5</span><span class="date">10.12.2026</span><span class="tag-new">Aktuell</span></summary>
+          <summary><span class="ver">0.9.6</span><span class="date">14.12.2026</span><span class="tag-new">Aktuell</span></summary>
           <div class="cl-body">
             <h4>Neu</h4>
             <ul>
+              <li><strong>Überarbeitetes Einstellungsfenster:</strong> größer, frei vergrößerbar und maximierbar (die Größe wird gemerkt). Die Seiten stehen in aufklappbaren Gruppen (Allgemein, Personalisierung, Desktop &amp; Interaktion, System &amp; Automatisierung, Hilfe), jede Seite ist in übersichtliche Karten gegliedert, schmale Fenster schneiden nichts mehr ab. Neuer Umschalter <strong>Einfach | Erweitert</strong>: Einfach blendet nur technische Bereiche aus, Werte bleiben unverändert. Die Suche findet Einstellungen über alle Seiten, auch über Beschreibungen und Synonyme, zeigt „Seite › Bereich“ und springt per Klick direkt hin.</li>
+              <li><strong>Widget-Verwaltung mit Live-Vorschau:</strong> Jedes Widget hat eine eigene Karte mit Vorschau im gewählten Design (wechselt sofort mit), Beschreibung, Status, Anzeigen/Schließen und unter „Erweitert“ Textfarbe und Zusatzoptionen. Die Vorschau lädt nichts aus dem Netz. Der Schalter „Offene Widgets beim Start wieder öffnen“ steht ganz oben.</li>
               <li><strong>Befehlssuche im Startmenü:</strong> Ohne Befehl findet die Suche nur installierte Apps, auch mit Tippfehlern (z. B. „discrod“ → Discord) und Kürzeln wie „cmd“. Eigene Apps stehen vor Windows-Apps; Systemtools und Verknüpfungen auf Handbücher, Webseiten oder Ordner erscheinen nicht. Befehle zeigen nur, was du suchst: <code>datei:</code>, <code>ordner:</code>, <code>orbit:</code> (Orbit-Funktionen wie Umrechner oder Insel-Tabs), <code>einstellung:</code> (springt in die passende Einstellung) und jede Dateiendung wie <code>pdf:rechnung</code> oder <code>mp4:song1</code>. Befehle lassen sich kombinieren (<code>datei:rechnung pdf:</code>), <kbd>Tab</kbd> vervollständigt, <kbd>Esc</kbd> leert erst die Suche. Durchsucht werden nur Dateinamen in Desktop, Dokumente, Downloads, Bilder, Musik, Videos und selbst gewählten Ordnern, nie ganze Laufwerke, alles lokal. Übersicht unter Einstellungen → Bedienungshilfen.</li>
+              <li><strong>Fenstervorschau in der Orbit-Taskleiste:</strong> Kurz auf einem App-Symbol verweilen zeigt eine Vorschau der offenen Fenster.</li>
               <li><strong>Neues App-Symbol</strong> für Project Orbit und den Installer.</li>
+            </ul>
+            <h4 class="fix">Behoben</h4>
+            <ul>
+              <li><strong>Regler „Größe der Tab-Icons“</strong> hatte keine Wirkung. Er verändert jetzt die Größe der Insel-Icons.</li>
+              <li><strong>Startmenü-Suche hing beim Tippen,</strong> weil die App-Symbole bei jedem Tastendruck neu geladen wurden. Sie laden jetzt im Hintergrund.</li>
+              <li><strong>„Hier ablegen“-Box:</strong> Sie blieb auf der Insel stehen, wenn man eine Datei über die Insel und dann in ein anderes Fenster zog. Jetzt verschwindet sie, sobald nicht mehr über der Insel gezogen wird.</li>
+              <li><strong>Taskleiste über Vollbild-Videos:</strong> Sie erschien, sobald man auf einem anderen Monitor in ein Fenster klickte. Jetzt bleibt sie ausgeblendet, solange auf ihrem Monitor ein Vollbild-Fenster ganz oben liegt.</li>
+            </ul>
+            <p class="cl-note">Gilt für Standard und Experimentell.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary><span class="ver">0.9.5</span><span class="date">10.12.2026</span></summary>
+          <div class="cl-body">
+            <h4>Neu</h4>
+            <ul>
               <li><strong>Orbit Horizon als eigenständige App:</strong> der Wallpaper-Client ohne die Insel, mit eigenem Fenster, Tray-Symbol und Autostart. Eigenes Setup, <a href="#horizon">Download hier auf der Seite</a>.</li>
               <li><strong>Orbit Horizon: Qualität „Ultra“ und 120 Bilder/s.</strong> Ultra rechnet in voller Auflösung mit Kantenglättung (Planeten, Ringe, Felsen, Wracks) und glättet Farbverläufe: keine Farbstufen, Linien oder Kacheln mehr im dunklen Hintergrund. Braucht mehr Prozessorleistung als „Hoch“.</li>
               <li><strong>Vom Handy empfangen</strong> (Ablage-Tab): QR-Code scannen, Dateien auf der Seite in die Box ziehen oder antippen und hochladen. Sie landen in <code>Downloads\Project Orbit</code>. Nur im eigenen WLAN, mit Einmal-Code, höchstens 10 Minuten, bis 2 GB pro Datei. Beim ersten Mal fragt die Windows-Firewall nach.</li>
             </ul>
             <h4 class="fix">Behoben</h4>
             <ul>
-              <li><strong>„Hier ablegen“-Box:</strong> Sie blieb auf der Insel stehen, wenn man eine Datei über die Insel und dann in ein anderes Fenster zog. Jetzt verschwindet sie, sobald nicht mehr über der Insel gezogen wird.</li>
               <li><strong>Windows-Taste im Vollbild:</strong> Sie öffnet jetzt immer das Orbit-Startmenü, auch in Vollbild-Spielen; das Spiel wird dafür minimiert. Vorher ging dort das Windows-Startmenü auf, das bei ausgeblendeter Taskleiste nicht funktionierte.</li>
               <li><strong>Startmenü und Alt+Tab</strong> funktionieren direkt nach dem Start, nicht erst nach Aus- und Einschalten.</li>
               <li><strong>Orbit-Taskleiste nach einem Vollbild-Spiel</strong> wieder nutzbar; sie bleibt zuverlässig im Vordergrund. Bleibt ein Spiel nach dem Klick auf eine App davor, wird es minimiert.</li>
@@ -582,7 +601,7 @@
               <li><strong>Alt+Tab Cover-Flow</strong> ruckelt mit Software-Zeichnung nicht mehr: eigener Renderer statt Windows-3D (etwa 5 statt 29 ms pro Bild).</li>
               <li>Sparsamere Speicherverwaltung, begrenzte Icon-Zwischenspeicher und ein lokales Protokoll, das festhält, warum Orbit sich beendet (zur Fehlersuche).</li>
             </ul>
-            <p class="cl-note">Gilt für Standard und Experimentell. Aktualisiert am 12.12.2026 (dreimal).</p>
+            <p class="cl-note">Gilt für Standard und Experimentell. Aktualisiert am 12.12.2026.</p>
           </div>
         </details>
 
@@ -642,16 +661,6 @@
           </div>
         </details>
 
-        <details>
-          <summary><span class="ver">0.9.1</span><span class="date">02.12.2026</span></summary>
-          <div class="cl-body">
-            <h4>Beide Ausgaben</h4>
-            <ul>
-              <li>Neu: <strong>Orbit-Taskleiste auf allen Monitoren gleichzeitig.</strong> Je Bildschirm eine Leiste im Stil der Insel; die Windows-Taskleisten der Nebenmonitore werden mit ausgeblendet. Schalter unter ⚙ → Taskleiste: „Auf allen Bildschirmen“ und „Je Bildschirm nur die Fenster, die dort liegen“. An- und Abstecken von Monitoren oder eine neue Skalierung passt die Leisten sofort an.</li>
-            </ul>
-            <p class="cl-note">Nur Standard / nur Experimentell: keine eigenen Änderungen.</p>
-          </div>
-        </details>
 
       </div>
     </section>
@@ -680,16 +689,16 @@
           <span class="dl-count" id="dl-count" hidden></span>
         </div>
         <p class="small rating-note" id="rating-note" hidden>Bewerten kann, wer Project Orbit über diese Seite heruntergeladen hat. Pro Internetanschluss zählt eine Stimme; eine neue Abgabe ersetzt sie. Ob jemand die App danach tatsächlich nutzt, prüfen wir nicht. <a href="datenschutz.html#bewertung">Datenschutz</a></p>
-        <p class="small">Version 0.9.5 · 8,7 MB · Windows 10 (2004+) &amp; 11 · x64 · ohne Adminrechte · <a href="#changelog">Was ist neu?</a></p>
+        <p class="small">Version 0.9.6 · 8,7 MB · Windows 10 (2004+) &amp; 11 · x64 · ohne Adminrechte · <a href="#changelog">Was ist neu?</a></p>
         <p class="small">Orbit Horizon ist unser Wallpaper-Client als eigene App (3,9 MB); in Project Orbit steckt er schon drin. <a href="#horizon">Mehr zu Horizon</a></p>
         <p class="small">Fehlt auf deinem PC die .NET Desktop Runtime 10, lädt das Setup sie einmalig von Microsoft nach (ca. 60 MB, fragt dann nach Adminrechten).</p>
         <p class="small">Das Setup ist nicht digital signiert. Windows SmartScreen kann deshalb warnen: „Weitere Informationen“ und dann „Trotzdem ausführen“ wählen.</p>
-        <p class="small hash">SHA-256: <code>7816C740AF2B349B7F4468E406DCE4A5FB90768D63C1E1BA823EF99DF7E1C336</code></p>
+        <p class="small hash">SHA-256: <code>563E04FA598CB344396D367219D50732A2DF2B04F536E5CB7C386807AD3A954B</code></p>
 
         <details class="dl-details">
           <summary>Installation, Deinstallation und Sicherheit</summary>
           <dl>
-            <dt>Version</dt><dd>0.9.5 (Standard und Experimentell)</dd>
+            <dt>Version</dt><dd>0.9.6 (Standard und Experimentell)</dd>
             <dt>System</dt><dd>Windows 10 ab Version 2004 oder Windows 11, 64-Bit (x64)</dd>
             <dt>Voraussetzung</dt><dd>.NET Desktop Runtime 10. Fehlt sie, lädt das Setup sie von Microsoft herunter und installiert sie; dafür fragt Windows nach Adminrechten.</dd>
             <dt>Adminrechte</dt><dd>Project Orbit selbst installiert sich nur für deinen Benutzer, ohne Adminrechte. Nur in der experimentellen Ausgabe startet der Lüfter-Helfer mit Adminrechten, und zwar erst, wenn du im Lüfter-Tab auf „Verbinden“ klickst.</dd>
@@ -748,8 +757,8 @@
           <button type="submit" class="btn btn-ghost" value="cancel">Abbrechen</button>
           <a class="btn exp-download is-locked" id="exp-download" aria-disabled="true" role="button" tabindex="-1">Erst beide Punkte bestätigen</a>
         </div>
-        <p class="small exp-meta">ProjectOrbit-Experimentell-Setup.exe · Version 0.9.5 · 10,3 MB · ersetzt eine installierte Standard-Ausgabe, deine Einstellungen bleiben erhalten.</p>
-        <p class="small hash exp-meta">SHA-256: <code>D6CE40C3BB2C3C8AB5D507FDEF46DB5450BC581E0ADF5D8A32A07528FD0D9F52</code></p>
+        <p class="small exp-meta">ProjectOrbit-Experimentell-Setup.exe · Version 0.9.6 · 10,3 MB · ersetzt eine installierte Standard-Ausgabe, deine Einstellungen bleiben erhalten.</p>
+        <p class="small hash exp-meta">SHA-256: <code>546BFBF24F6986AF79E1F800B1E3F935A71D359FE6DED074392C270BA33AB2C5</code></p>
       </form>
     </dialog>
   </main>
@@ -764,7 +773,7 @@
         <li><a href="kontakt.html">Kontakt</a></li>
       </ul>
     </nav>
-    <p><strong>Project Orbit</strong> · Version 0.9.5 · kostenlos</p>
+    <p><strong>Project Orbit</strong> · Version 0.9.6 · kostenlos</p>
     <p class="small marks">Project Orbit ist ein unabhängiges Projekt und steht in keiner Verbindung zu Apple, Spotify, Discord, Google oder Microsoft; es wird von diesen Unternehmen weder unterstützt noch empfohlen. „Dynamic Island“ ist eine Marke von Apple Inc., „Spotify“ eine Marke von Spotify AB, „Discord“ eine Marke von Discord Inc., „YouTube“ eine Marke von Google LLC, „Windows“ eine Marke der Microsoft Corporation.</p>
     <p class="credits"><span>Founder &amp; Dev <strong>6Bitez</strong></span><span>Co-Founder &amp; Dev <strong>TekkMcs</strong></span></p>
   </footer>
